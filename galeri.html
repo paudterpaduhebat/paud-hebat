@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Galeri Kegiatan - PAUD Terpadu TPA Hebat</title>
+<link rel="icon" type="image/png" href="foto/logo.png">
+<link rel="apple-touch-icon" href="foto/logo.png">
+
+<meta name="description" content="Galeri kegiatan PAUD Terpadu TPA Hebat Jampiroso Temanggung dari tahun 2011 sampai 2026: kegiatan kelas, outing class, kunjungan, dan akhirussanah.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+:root{--cream:#FFFFFF;--cream-soft:#FFF7E8;--sage:#17856C;--sage-dark:#0C4A3F;--sage-soft:#DCF1E8;
+--terracotta:#F4761B;--terracotta-dark:#D15A05;--terracotta-pale:#FFE2B8;--ink:#243029;--ink-soft:#5E6D64;
+--shadow:0 20px 48px -22px rgba(12,74,63,.26);--shadow-sm:0 10px 26px -14px rgba(12,74,63,.2);}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Nunito',sans-serif;color:var(--ink);background:var(--cream);}
+h1,h2,h3,.brand-text .name,.chip{font-family:'Baloo 2',sans-serif;font-weight:600;margin:0;}
+a{text-decoration:none;color:inherit}
+img{max-width:100%;display:block}
+.container{max-width:1180px;margin:0 auto;padding:0 24px;}
+#navbar{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.95);backdrop-filter:blur(10px);border-bottom:1px solid rgba(12,74,63,.1);}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;padding:14px 24px;max-width:1180px;margin:0 auto;gap:14px;}
+.brand{display:flex;align-items:center;gap:12px;}
+.brand .logo-dot{width:46px;height:46px;display:flex;align-items:center;justify-content:center;flex-shrink:0;}.brand .logo-dot img{width:100%;height:100%;object-fit:contain;display:block;}
+.brand-text{display:flex;flex-direction:column;line-height:1.1;}
+.brand-text .name{font-size:1.1rem;color:var(--sage-dark);}
+.brand-text .sub{font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;color:var(--terracotta-dark);font-weight:700;}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:11px 22px;border-radius:999px;font-weight:700;font-size:.9rem;font-family:'Baloo 2';background:var(--sage-dark);color:#fff;box-shadow:0 14px 28px -12px rgba(12,74,63,.45);white-space:nowrap;}
+.btn:hover{background:#0C4A3F;}
+.hero{background:var(--cream-soft);padding:54px 0 44px;text-align:center;}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:.72rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--terracotta-dark);}
+.eyebrow::before{content:'';width:26px;height:1px;background:var(--terracotta);}
+.hero h1{font-size:clamp(1.9rem,4vw,2.9rem);color:var(--sage-dark);margin:16px 0 10px;}
+.hero p{color:var(--ink-soft);max-width:620px;margin:0 auto;line-height:1.7;}
+#filter{position:sticky;top:72px;z-index:90;background:rgba(255,248,238,.96);backdrop-filter:blur(8px);padding:14px 0;border-bottom:1px solid rgba(36,31,25,.07);}
+
+.hero h1{position:relative;padding-bottom:20px;}
+.hero h1::after{content:'';position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:96px;height:16px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='16' viewBox='0 0 96 16'%3E%3Cpath d='M3 8c6-8 12 8 18 0s12-8 18 0 12 8 18 0 12-8 18 0 12 8 18 0' fill='none' stroke='%23F4761B' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat center/contain;}
+.chips{display:flex;gap:9px;flex-wrap:wrap;justify-content:center;}
+.chip{border:1.5px solid rgba(12,74,63,.25);background:#fff;color:var(--sage-dark);font-size:.92rem;padding:8px 18px;border-radius:999px;cursor:pointer;transition:.2s;}
+.chip:hover{border-color:var(--terracotta);}
+.chip.active{background:var(--sage-dark);color:#fff;border-color:var(--sage-dark);}
+.yr{padding:42px 0 10px;}
+.yr-head{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;border-bottom:2px solid var(--cream-soft);padding-bottom:12px;margin-bottom:8px;}
+.yr-head h2{font-size:2rem;color:var(--sage-dark);}
+.yr-head span{font-size:.84rem;color:var(--ink-soft);}
+.keg{margin:26px 0 14px;font-size:1.08rem;color:var(--terracotta-dark);display:flex;align-items:center;gap:9px;}
+.keg i{font-size:.92rem;opacity:.8}
+.grid{columns:4;column-gap:14px;}
+@media(max-width:1000px){.grid{columns:3}}
+figure{break-inside:avoid;margin:0 0 14px;border-radius:16px;overflow:hidden;position:relative;cursor:zoom-in;box-shadow:var(--shadow-sm);background:#fff;}
+figure img{width:100%;transition:transform .45s ease;}
+figure:hover img{transform:scale(1.05);}
+figcaption{position:absolute;left:0;right:0;bottom:0;padding:30px 14px 11px;color:#fff;font-size:.82rem;font-weight:600;
+background:linear-gradient(transparent,rgba(22,58,117,.88));opacity:0;transition:opacity .25s;}
+figure:hover figcaption{opacity:1;}
+@media(hover:none){figcaption{opacity:1}}
+.hide{display:none}
+#lb{position:fixed;inset:0;background:rgba(22,33,52,.94);z-index:200;display:none;align-items:center;justify-content:center;flex-direction:column;padding:20px;}
+#lb.on{display:flex}
+#lb img{max-width:92vw;max-height:78vh;border-radius:12px;}
+#lb .cap{color:#fff;margin-top:14px;text-align:center;font-weight:600;}
+#lb .cap small{display:block;color:var(--terracotta-pale);font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:.68rem;margin-bottom:5px;}
+#lb .x{position:absolute;top:16px;right:22px;color:#fff;font-size:2rem;cursor:pointer;line-height:1;}
+#lb .arw{position:absolute;top:50%;transform:translateY(-50%);width:50px;height:50px;border-radius:50%;background:rgba(255,255,255,.14);color:#fff;display:flex;align-items:center;justify-content:center;cursor:pointer;border:none;font-size:1.1rem;}
+#lb .arw:hover{background:var(--terracotta);}
+#lb .prev{left:18px}#lb .next{right:18px}
+footer{background:#0C4A3F;color:rgba(255,255,255,.78);padding:40px 0 26px;text-align:center;font-size:.86rem;margin-top:40px;}
+footer b{color:#fff;font-family:'Baloo 2';}
+footer a{color:var(--terracotta-pale);font-weight:700;}
+.wa-float{position:fixed;bottom:22px;right:22px;z-index:150;width:58px;height:58px;border-radius:50%;background:#17604A;color:#fff;display:flex;align-items:center;justify-content:center;font-size:1.6rem;box-shadow:0 14px 32px -10px rgba(31,122,92,.7);}
+#keAtas{position:fixed;bottom:90px;right:22px;z-index:150;width:46px;height:46px;border-radius:50%;border:none;background:#fff;color:var(--sage-dark);box-shadow:0 12px 26px -12px rgba(12,74,63,.5);display:none;align-items:center;justify-content:center;font-size:1rem;cursor:pointer;}
+#keAtas.on{display:flex;}
+body.terkunci{overflow:hidden;}
+
+/* ===== tampilan untuk layar kecil ===== */
+@media(max-width:820px){
+  .container{padding:0 16px;}
+  #navbar{position:static;}
+  .nav-inner{padding:10px 16px;gap:10px;}
+  .brand .logo-dot{width:38px;height:38px;}
+  .brand-text .name{font-size:.95rem;}
+  .brand-text .sub{display:none;}
+  .nav-inner .btn{padding:9px 16px;font-size:.82rem;}
+  .hero{padding:30px 0 24px;}
+  .hero h1{font-size:1.6rem;margin:10px 0 6px;padding-bottom:16px;}
+  .hero h1::after{width:72px;height:12px;}
+  .hero p{font-size:.9rem;line-height:1.6;}
+  #filter{top:0;padding:10px 0;}
+  #filter .container{padding:0;}
+  .chips{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;gap:7px;padding:2px 16px;scroll-snap-type:x proximity;-ms-overflow-style:none;scrollbar-width:none;}
+  .chips::-webkit-scrollbar{display:none;}
+  .chip{flex:0 0 auto;font-size:.85rem;padding:7px 14px;scroll-snap-align:center;}
+  .yr{padding:26px 0 4px;}
+  .yr-head{gap:8px;padding-bottom:9px;}
+  .yr-head h2{font-size:1.5rem;}
+  .yr-head span{font-size:.76rem;}
+  .keg{margin:18px 0 10px;font-size:.95rem;}
+  .grid{columns:2;column-gap:10px;}
+  figure{margin:0 0 10px;border-radius:13px;}
+  figcaption{padding:22px 9px 8px;font-size:.7rem;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;}
+  footer{margin-top:26px;padding:30px 0 22px;}
+  #lb{padding:12px;}
+  #lb img{max-width:96vw;max-height:66vh;}
+  #lb .cap{font-size:.85rem;margin-top:10px;padding:0 10px;}
+  #lb .x{top:10px;right:12px;width:42px;height:42px;display:flex;align-items:center;justify-content:center;border-radius:50%;background:rgba(255,255,255,.15);font-size:1.5rem;}
+  #lb .arw{top:auto;bottom:18px;transform:none;width:52px;height:52px;background:rgba(255,255,255,.2);}
+  #lb .prev{left:calc(50% - 72px);}
+  #lb .next{right:calc(50% - 72px);}
+}
+@media(max-width:380px){.grid{columns:1;}}
+</style>
+</head>
+<body>
+
+<nav id="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="brand">
+      <span class="logo-dot"><img src="foto/logo.png" alt="Logo PAUD Terpadu TPA Hebat"></span>
+      <span class="brand-text"><span class="name">PAUD Terpadu TPA Hebat</span><span class="sub">Est. 2011 · Jampiroso Temanggung</span></span>
+    </a>
+    <a href="index.html" class="btn"><i class="fa-solid fa-arrow-left"></i> Beranda</a>
+  </div>
+</nav>
+
+<section class="hero">
+  <div class="container">
+    <span class="eyebrow">Galeri Kegiatan</span>
+    <h1>Perjalanan kami sejak 2011</h1>
+    <p>Kumpulan momen anak-anak PAUD Terpadu TPA Hebat dari tahun ke tahun: kegiatan harian di kelas, outing class, kunjungan belajar, sampai panggung akhirussanah. Klik foto untuk melihat ukuran penuh.</p>
+  </div>
+</section>
+
+<div id="filter">
+  <div class="container chips">
+      <button class="chip active" data-y="semua">Semua Tahun</button>
+      <button class="chip" data-y="2011">2011</button>
+      <button class="chip" data-y="2012">2012</button>
+      <button class="chip" data-y="2013">2013</button>
+      <button class="chip" data-y="2014">2014</button>
+      <button class="chip" data-y="2015">2015</button>
+      <button class="chip" data-y="2016">2016</button>
+      <button class="chip" data-y="2017">2017</button>
+      <button class="chip" data-y="2018">2018</button>
+      <button class="chip" data-y="2019-2021">2019–2021</button>
+      <button class="chip" data-y="2022">2022</button>
+      <button class="chip" data-y="2023">2023</button>
+      <button class="chip" data-y="2024">2024</button>
+      <button class="chip" data-y="2025">2025</button>
+      <button class="chip" data-y="2026">2026</button>
+  </div>
+</div>
+
+<div class="container">
+<section class="yr" data-y="2011">
+  <div class="yr-head"><h2>2011</h2><span>15 foto · Kegiatan Harian</span></div>
+  <h3 class="keg"><i class="fa-solid fa-camera-retro"></i> Kegiatan Harian</h3>
+  <div class="grid">
+    <figure data-i="0"><img loading="lazy" src="foto-galeri-web/2011-001.jpg" alt="Kegiatan Harian"><figcaption>Kegiatan Harian</figcaption></figure>
+    <figure data-i="1"><img loading="lazy" src="foto-galeri-web/2011-002.jpg" alt="Kegiatan Harian"><figcaption>Kegiatan Harian</figcaption></figure>
+    <figure data-i="2"><img loading="lazy" src="foto-galeri-web/2011-003.jpg" alt="Bermain perosotan"><figcaption>Bermain perosotan</figcaption></figure>
+    <figure data-i="3"><img loading="lazy" src="foto-galeri-web/2011-004.jpg" alt="Kegiatan Harian"><figcaption>Kegiatan Harian</figcaption></figure>
+    <figure data-i="4"><img loading="lazy" src="foto-galeri-web/2011-005.jpg" alt="Belajar melukis"><figcaption>Belajar melukis</figcaption></figure>
+    <figure data-i="5"><img loading="lazy" src="foto-galeri-web/2011-006.jpg" alt="Kegiatan Harian"><figcaption>Kegiatan Harian</figcaption></figure>
+    <figure data-i="6"><img loading="lazy" src="foto-galeri-web/2011-007.jpg" alt="Kegiatan Harian"><figcaption>Kegiatan Harian</figcaption></figure>
+    <figure data-i="7"><img loading="lazy" src="foto-galeri-web/2011-008.jpg" alt="Papan nama Lembaga PAUD Hebat"><figcaption>Papan nama Lembaga PAUD Hebat</figcaption></figure>
+    <figure data-i="8"><img loading="lazy" src="foto-galeri-web/2011-009.jpg" alt="Bermain balok"><figcaption>Bermain balok</figcaption></figure>
+    <figure data-i="9"><img loading="lazy" src="foto-galeri-web/2011-010.jpg" alt="Karya wisata keliling Jampiroso"><figcaption>Karya wisata keliling Jampiroso</figcaption></figure>
+    <figure data-i="10"><img loading="lazy" src="foto-galeri-web/2011-011.jpg" alt="Naik kereta wisata keliling kampung"><figcaption>Naik kereta wisata keliling kampung</figcaption></figure>
+    <figure data-i="11"><img loading="lazy" src="foto-galeri-web/2011-012.jpg" alt="Kegiatan Harian"><figcaption>Kegiatan Harian</figcaption></figure>
+    <figure data-i="12"><img loading="lazy" src="foto-galeri-web/2011-013.jpg" alt="Kegiatan Harian"><figcaption>Kegiatan Harian</figcaption></figure>
+    <figure data-i="13"><img loading="lazy" src="foto-galeri-web/2011-014.jpg" alt="Kegiatan Harian"><figcaption>Kegiatan Harian</figcaption></figure>
+    <figure data-i="14"><img loading="lazy" src="foto-galeri-web/2011-015.jpg" alt="Ruang bermain penuh warna"><figcaption>Ruang bermain penuh warna</figcaption></figure>
+  </div>
+</section>
+<section class="yr" data-y="2012">
+  <div class="yr-head"><h2>2012</h2><span>15 foto · Kegiatan & Pawai</span></div>
+  <h3 class="keg"><i class="fa-solid fa-camera-retro"></i> Kegiatan &amp; Pawai</h3>
+  <div class="grid">
+    <figure data-i="15"><img loading="lazy" src="foto-galeri-web/2012-016.jpg" alt="Jalan-jalan keliling kampung"><figcaption>Jalan-jalan keliling kampung</figcaption></figure>
+    <figure data-i="16"><img loading="lazy" src="foto-galeri-web/2012-017.jpg" alt="Kunjungan petugas kepolisian"><figcaption>Kunjungan petugas kepolisian</figcaption></figure>
+    <figure data-i="17"><img loading="lazy" src="foto-galeri-web/2012-018.jpg" alt="Kegiatan &amp; Pawai"><figcaption>Kegiatan &amp; Pawai</figcaption></figure>
+    <figure data-i="18"><img loading="lazy" src="foto-galeri-web/2012-019.jpg" alt="Kegiatan &amp; Pawai"><figcaption>Kegiatan &amp; Pawai</figcaption></figure>
+    <figure data-i="19"><img loading="lazy" src="foto-galeri-web/2012-020.jpg" alt="Latihan menari"><figcaption>Latihan menari</figcaption></figure>
+    <figure data-i="20"><img loading="lazy" src="foto-galeri-web/2012-021.jpg" alt="Kegiatan &amp; Pawai"><figcaption>Kegiatan &amp; Pawai</figcaption></figure>
+    <figure data-i="21"><img loading="lazy" src="foto-galeri-web/2012-022.jpg" alt="Kegiatan &amp; Pawai"><figcaption>Kegiatan &amp; Pawai</figcaption></figure>
+    <figure data-i="22"><img loading="lazy" src="foto-galeri-web/2012-023.jpg" alt="Kegiatan &amp; Pawai"><figcaption>Kegiatan &amp; Pawai</figcaption></figure>
+    <figure data-i="23"><img loading="lazy" src="foto-galeri-web/2012-024.jpg" alt="Bermain mandi bola"><figcaption>Bermain mandi bola</figcaption></figure>
+    <figure data-i="24"><img loading="lazy" src="foto-galeri-web/2012-025.jpg" alt="Bermain air"><figcaption>Bermain air</figcaption></figure>
+    <figure data-i="25"><img loading="lazy" src="foto-galeri-web/2012-026.jpg" alt="Papan nama buatan anak-anak"><figcaption>Papan nama buatan anak-anak</figcaption></figure>
+    <figure data-i="26"><img loading="lazy" src="foto-galeri-web/2012-027.jpg" alt="Mengenal profesi"><figcaption>Mengenal profesi</figcaption></figure>
+    <figure data-i="27"><img loading="lazy" src="foto-galeri-web/2012-028.jpg" alt="Pawai bersama PAUD Hebat"><figcaption>Pawai bersama PAUD Hebat</figcaption></figure>
+    <figure data-i="28"><img loading="lazy" src="foto-galeri-web/2012-029.jpg" alt="Pawai budaya"><figcaption>Pawai budaya</figcaption></figure>
+    <figure data-i="29"><img loading="lazy" src="foto-galeri-web/2012-030.jpg" alt="Mengenal busana adat"><figcaption>Mengenal busana adat</figcaption></figure>
+  </div>
+</section>
+<section class="yr" data-y="2013">
+  <div class="yr-head"><h2>2013</h2><span>30 foto · Kunjungan Kecamatan · Kunjungan Polres · Outing Class & Family Gathering</span></div>
+  <h3 class="keg"><i class="fa-solid fa-camera-retro"></i> Kunjungan Kecamatan</h3>
+  <div class="grid">
+    <figure data-i="30"><img loading="lazy" src="foto-galeri-web/2013-031.jpg" alt="Kunjungan Kecamatan"><figcaption>Kunjungan Kecamatan</figcaption></figure>
+    <figure data-i="31"><img loading="lazy" src="foto-galeri-web/2013-032.jpg" alt="Kunjungan Kecamatan"><figcaption>Kunjungan Kecamatan</figcaption></figure>
+    <figure data-i="32"><img loading="lazy" src="foto-galeri-web/2013-033.jpg" alt="Kunjungan Kecamatan"><figcaption>Kunjungan Kecamatan</figcaption></figure>
+  </div>
+  <h3 class="keg"><i class="fa-solid fa-camera-retro"></i> Kunjungan Polres</h3>
+  <div class="grid">
+    <figure data-i="33"><img loading="lazy" src="foto-galeri-web/2013-034.jpg" alt="Kunjungan Polres"><figcaption>Kunjungan Polres</figcaption></figure>
+    <figure data-i="34"><img loading="lazy" src="foto-galeri-web/2013-035.jpg" alt="Kunjungan Polres"><figcaption>Kunjungan Polres</figcaption></figure>
+    <figure data-i="35"><img loading="lazy" src="foto-galeri-web/2013-036.jpg" alt="Kunjungan Polres"><figcaption>Kunjungan Polres</figcaption></figure>
+    <figure data-i="36"><img loading="lazy" src="foto-galeri-web/2013-037.jpg" alt="Kunjungan Polres"><figcaption>Kunjungan Polres</figcaption></figure>
+    <figure data-i="37"><img loading="lazy" src="foto-galeri-web/2013-038.jpg" alt="Bertemu maskot"><figcaption>Bertemu maskot</figcaption></figure>
+    <figure data-i="38"><img loading="lazy" src="foto-galeri-web/2013-039.jpg" alt="Berkenalan dengan bapak polisi"><figcaption>Berkenalan dengan bapak polisi</figcaption></figure>
+    <figure data-i="39"><img loading="lazy" src="foto-galeri-web/2013-040.jpg" alt="Kunjungan Polres"><figcaption>Kunjungan Polres</figcaption></figure>
+    <figure data-i="40"><img loading="lazy" src="foto-galeri-web/2013-041.jpg" alt="Melihat kendaraan patroli"><figcaption>Melihat kendaraan patroli</figcaption></figure>
+    <figure data-i="41"><img loading="lazy" src="foto-galeri-web/2013-042.jpg" alt="Melihat mobil patroli"><figcaption>Melihat mobil patroli</figcaption></figure>
+    <figure data-i="42"><img loading="lazy" src="foto-galeri-web/2013-043.jpg" alt="Kunjungan Polres"><figcaption>Kunjungan Polres</figcaption></figure>
+    <figure data-i="43"><img loading="lazy" src="foto-galeri-web/2013-044.jpg" alt="Melihat koleksi satwa"><figcaption>Melihat koleksi satwa</figcaption></figure>
+    <figure data-i="44"><img loading="lazy" src="foto-galeri-web/2013-045.jpg" alt="Kunjungan Polres"><figcaption>Kunjungan Polres</figcaption></figure>
+  </div>
+  <h3 class="keg"><i class="fa-solid fa-camera-retro"></i> Outing Class &amp; Family Gathering</h3>
+  <div class="grid">
+    <figure data-i="195"><img loading="lazy" src="foto-galeri-web/2013-196.jpg" alt="Asyik naik perahu karet bersama teman"><figcaption>Asyik naik perahu karet bersama teman</figcaption></figure>
+    <figure data-i="196"><img loading="lazy" src="foto-galeri-web/2013-197.jpg" alt="Menangkap ikan di kolam lumpur"><figcaption>Menangkap ikan di kolam lumpur</figcaption></figure>
+    <figure data-i="197"><img loading="lazy" src="foto-galeri-web/2013-198.jpg" alt="Meniti jembatan kecil bersama bunda"><figcaption>Meniti jembatan kecil bersama bunda</figcaption></figure>
+    <figure data-i="198"><img loading="lazy" src="foto-galeri-web/2013-199.jpg" alt="Berani menyeberang di titian tinggi"><figcaption>Berani menyeberang di titian tinggi</figcaption></figure>
+    <figure data-i="199"><img loading="lazy" src="foto-galeri-web/2013-200.jpg" alt="Senang melewati terowongan"><figcaption>Senang melewati terowongan</figcaption></figure>
+    <figure data-i="200"><img loading="lazy" src="foto-galeri-web/2013-201.jpg" alt="Berfoto bersama maskot"><figcaption>Berfoto bersama maskot</figcaption></figure>
+    <figure data-i="201"><img loading="lazy" src="foto-galeri-web/2013-202.jpg" alt="Bermain perosotan di taman"><figcaption>Bermain perosotan di taman</figcaption></figure>
+    <figure data-i="202"><img loading="lazy" src="foto-galeri-web/2013-203.jpg" alt="Lomba memindahkan karet bersama orang tua"><figcaption>Lomba memindahkan karet bersama orang tua</figcaption></figure>
+    <figure data-i="203"><img loading="lazy" src="foto-galeri-web/2013-204.jpg" alt="Adik kecil ikut meramaikan acara"><figcaption>Adik kecil ikut meramaikan acara</figcaption></figure>
+    <figure data-i="204"><img loading="lazy" src="foto-galeri-web/2013-205.jpg" alt="Lomba memindahkan botol"><figcaption>Lomba memindahkan botol</figcaption></figure>
+    <figure data-i="205"><img loading="lazy" src="foto-galeri-web/2013-206.jpg" alt="Bermain kereta-keretaan beriringan"><figcaption>Bermain kereta-keretaan beriringan</figcaption></figure>
+    <figure data-i="206"><img loading="lazy" src="foto-galeri-web/2013-207.jpg" alt="Berbaris rapi bersama bunda guru"><figcaption>Berbaris rapi bersama bunda guru</figcaption></figure>
+    <figure data-i="207"><img loading="lazy" src="foto-galeri-web/2013-208.jpg" alt="Berebut memeluk maskot"><figcaption>Berebut memeluk maskot</figcaption></figure>
+    <figure data-i="208"><img loading="lazy" src="foto-galeri-web/2013-209.jpg" alt="Lomba memecahkan balon"><figcaption>Lomba memecahkan balon</figcaption></figure>
+    <figure data-i="209"><img loading="lazy" src="foto-galeri-web/2013-210.jpg" alt="Seru-seruan lomba karet dan sedotan"><figcaption>Seru-seruan lomba karet dan sedotan</figcaption></figure>
+  </div>
+</section>
+<section class="yr" data-y="2014">
+  <div class="yr-head"><h2>2014</h2><span>15 foto · Panggung & Perayaan · Kegiatan Harian · Kegiatan Kelas</span></div>
+  <h3 class="keg"><i class="fa-solid fa-camera-retro"></i> Panggung &amp; Perayaan</h3>
+  <div class="grid">
+    <figure data-i="180"><img loading="lazy" src="foto-galeri-web/2014-181.jpg" alt="Foto bersama Peringatan HUT PAUD Hebat"><figcaption>Foto bersama Peringatan HUT PAUD Hebat</figcaption></figure>
+    <figure data-i="181"><img loading="lazy" src="foto-galeri-web/2014-182.jpg" alt="Pentas Seni Akhirussanah di panggung sekolah"><figcaption>Pentas Seni Akhirussanah di panggung sekolah</figcaption></figure>
+    <figure data-i="182"><img loading="lazy" src="foto-galeri-web/2014-183.jpg" alt="Menampilkan tarian di Pentas Seni Akhirussanah"><figcaption>Menampilkan tarian di Pentas Seni Akhirussanah</figcaption></figure>
+    <figure data-i="183"><img loading="lazy" src="foto-galeri-web/2014-184.jpg" alt="Tampil menari di Gebyar PAUD Kabupaten Temanggung"><figcaption>Tampil menari di Gebyar PAUD Kabupaten Temanggung</figcaption></figure>
+    <figure data-i="184"><img loading="lazy" src="foto-galeri-web/2014-185.jpg" alt="Bersiap tampil dengan busana tari"><figcaption>Bersiap tampil dengan busana tari</figcaption></figure>
+    <figure data-i="185"><img loading="lazy" src="foto-galeri-web/2014-186.jpg" alt="Bermain peran dengan kostum binatang"><figcaption>Bermain peran dengan kostum binatang</figcaption></figure>
+  </div>
+  <h3 class="keg"><i class="fa-solid fa-camera-retro"></i> Kegiatan Harian</h3>
+  <div class="grid">
+    <figure data-i="186"><img loading="lazy" src="foto-galeri-web/2014-187.jpg" alt="Membuat bendera kecil di halaman sekolah"><figcaption>Membuat bendera kecil di halaman sekolah</figcaption></figure>
+    <figure data-i="187"><img loading="lazy" src="foto-galeri-web/2014-188.jpg" alt="Bermain air bersama teman"><figcaption>Bermain air bersama teman</figcaption></figure>
+    <figure data-i="188"><img loading="lazy" src="foto-galeri-web/2014-189.jpg" alt="Belajar memilah sampah plastik"><figcaption>Belajar memilah sampah plastik</figcaption></figure>
+    <figure data-i="189"><img loading="lazy" src="foto-galeri-web/2014-190.jpg" alt="Foto bersama bunda guru di halaman"><figcaption>Foto bersama bunda guru di halaman</figcaption></figure>
+  </div>
+  <h3 class="keg"><i class="fa-solid fa-camera-retro"></i> Kegiatan Kelas</h3>
+  <div class="grid">
+    <figure data-i="190"><img loading="lazy" src="foto-galeri-web/2014-191.jpg" alt="Asyik melukis di atas papan"><figcaption>Asyik melukis di atas papan</figcaption></figure>
+    <figure data-i="191"><img loading="lazy" src="foto-galeri-web/2014-192.jpg" alt="Bermain media biji-bijian"><figcaption>Bermain media biji-bijian</figcaption></figure>
+    <figure data-i="192"><img loading="lazy" src="foto-galeri-web/2014-193.jpg" alt="Berkelompok mengerjakan tugas bersama"><figcaption>Berkelompok mengerjakan tugas bersama</figcaption></figure>
+    <figure data-i="193"><img loading="lazy" src="foto-galeri-web/2014-194.jpg" alt="Menyusun balok kayu warna-warni"><figcaption>Menyusun balok kayu warna-warni</figcaption></figure>
+    <figure data-i="194"><img loading="lazy" src="foto-galeri-web/2014-195.jpg" alt="Belajar bersama bunda guru di dalam kelas"><figcaption>Belajar bersama bunda guru di dalam kelas</figcaption></figure>
+  </div>
+</section>
+<section class="yr" data-y="2015">
+  <div class="yr-head"><h2>2015</h2><span>29 foto · Kegiatan Harian · Kegiatan Kelas · Kunjungan Belajar · Outing Class ke Peternakan · Jalan-jalan ke Taman Kali Progo</span></div>
+  <h3 class="keg"><i class="fa-solid fa-camera-retro"></i> Kegiatan Harian</h3>
+  <div class="grid">
+    <figure data-i="166"><img loading="lazy" src="foto-galeri-web/2015-167.jpg" alt="Jalan sehat bersama bunda guru"><figcaption>Jalan sehat bersama bunda guru</figcaption></figure>
+    <figure data-i="167"><img loading="lazy" src="foto-galeri-web/2015-168.jpg" alt="Berkumpul di halaman sekolah"><figcaption>Berkumpul di halaman sekolah</figcaption></figure>
+    <figure data-i="168"><img loading="lazy" src="foto-galeri-web/2015-169.jpg" alt="Menyusuri jalan desa bersama bunda"><figcaption>Menyusuri jalan desa bersama bunda</figcaption></figure>
+    <figure data-i="170"><img loading="lazy" src="foto-galeri-web/2015-171.jpg" alt="Belajar mencuci sendiri"><figcaption>Belajar mencuci sendiri</figcaption></figure>
+    <figure data-i="179"><img loading="lazy" src="foto-galeri-web/2015-180.jpg" alt="Bunda guru di depan PAUD Hebat"><figcaption>Bunda guru di depan PAUD Hebat</figcaption></figure>
+  </div>
+  <h3 class="keg"><i class="fa-solid fa-camera-retro"></i> Kegiatan Kelas</h3>
+  <div class="grid">
+    <figure data-i="169"><img loading="lazy" src="foto-galeri-web/2015-170.jpg" alt="Mewarnai bersama di halaman"><figcaption>Mewarnai bersama di halaman</figcaption></figure>
+    <figure data-i="173"><img loading="lazy" src="foto-galeri-web/2015-174.jpg" alt="Bermain bersama di ruang kelas"><figcaption>Bermain bersama di ruang kelas</figcaption></figure>
+    <figure data-i="178"><img loading="lazy" src="foto-galeri-web/2015-179.jpg" alt="Bermain di ruang bermain"><figcaption>Bermain di ruang bermain</figcaption></figure>
+  </div>
+  <h3 class="keg"><i class="fa-solid fa-camera-retro"></i> Kunjungan Belajar</h3>
+  <div class="grid">
+    <figure data-i="171"><img loading="lazy" src="foto-galeri-web/2015-172.jpg" alt="Kunjungan ke pemadam kebakaran"><figcaption>Kunjungan ke pemadam kebakaran</figcaption></figure>
+    <figure data-i="172"><img loading="lazy" src="foto-galeri-web/2015-173.jpg" alt="Mendengarkan penyuluhan di aula"><figcaption>Mendengarkan penyuluhan di aula</figcaption></figure>
+    <figure data-i="174"><img loading="lazy" src="foto-galeri-web/2015-175.jpg" alt="Kunjungan ke kantor pos"><figcaption>Kunjungan ke kantor pos</figcaption></figure>
+    <figure data-i="175"><img loading="lazy" src="foto-galeri-web/2015-176.jpg" alt="Bersiap berkunjung ke radio"><figcaption>Bersiap berkunjung ke radio</figcaption></figure>
+    <figure data-i="176"><img loading="lazy" src="foto-galeri-web/2015-177.jpg" alt="Bernyanyi bersama ibu polisi"><figcaption>Bernyanyi bersama ibu polisi</figcaption></figure>
+    <figure data-i="177"><img loading="lazy" src="foto-galeri-web/2015-178.jpg" alt="Mengenal kendaraan besar di terminal"><figcaption>Mengenal kendaraan besar di terminal</figcaption></figure>
+  </div>
+  <h3 class="keg"><i class="fa-solid fa-camera-retro"></i> Outing Class ke Peternakan</h3>
+  <div class="grid">
+    <figure data-i="210"><img loading="lazy" src="foto-galeri-web/2015-211.jpg" alt="Memberi makan sapi di kandang"><figcaption>Memberi makan sapi di kandang</figcaption></figure>
+    <figure data-i="211"><img loading="lazy" src="foto-galeri-web/2015-212.jpg" alt="Melihat sapi dari dekat"><figcaption>Melihat sapi dari dekat</figcaption></figure>
+    <figure data-i="212"><img loading="lazy" src="foto-galeri-web/2015-213.jpg" alt="Mendengarkan penjelasan peternak"><figcaption>Mendengarkan penjelasan peternak</figcaption></figure>
+    <figure data-i="213"><img loading="lazy" src="foto-galeri-web/2015-214.jpg" alt="Bergantian memberi rumput"><figcaption>Bergantian memberi rumput</figcaption></figure>
+    <figure data-i="214"><img loading="lazy" src="foto-galeri-web/2015-215.jpg" alt="Mengamati suasana peternakan"><figcaption>Mengamati suasana peternakan</figcaption></figure>
+    <figure data-i="215"><img loading="lazy" src="foto-galeri-web/2015-216.jpg" alt="Seru-seruan membawa rumput"><figcaption>Seru-seruan membawa rumput</figcaption></figure>
+  </div>
+  <h3 class="keg"><i class="fa-solid fa-camera-retro"></i> Jalan-jalan ke Taman Kali Progo</h3>
+  <div class="grid">
+    <figure data-i="216"><img loading="lazy" src="foto-galeri-web/2015-217.jpg" alt="Foto bersama bunda guru di taman"><figcaption>Foto bersama bunda guru di taman</figcaption></figure>
+    <figure data-i="217"><img loading="lazy" src="foto-galeri-web/2015-218.jpg" alt="Naik ayunan bersama teman"><figcaption>Naik ayunan bersama teman</figcaption></figure>
+    <figure data-i="218"><img loading="lazy" src="foto-galeri-web/2015-219.jpg" alt="Bermain di taman bermain"><figcaption>Bermain di taman bermain</figcaption></figure>
+    <figure data-i="219"><img loading="lazy" src="foto-galeri-web/2015-220.jpg" alt="Naik jungkat-jungkit beramai-ramai"><figcaption>Naik jungkat-jungkit beramai-ramai</figcaption></figure>
+    <figure data-i="220"><img loading="lazy" src="foto-galeri-web/2015-221.jpg" alt="Tertawa bersama di permainan taman"><figcaption>Tertawa bersama di permainan taman</figcaption></figure>
+    <figure data-i="221"><img loading="lazy" src="foto-galeri-web/2015-222.jpg" alt="Berjalan beriringan bersama bunda"><figcaption>Berjalan beriringan bersama bunda</figcaption></figure>
+    <figure data-i="222"><img loading="lazy" src="foto-galeri-web/2015-223.jpg" alt="Berkumpul sebelum pulang"><figcaption>Berkumpul sebelum pulang</figcaption></figure>
+    <figure data-i="223"><img loading="lazy" src="foto-galeri-web/2015-224.jpg" alt="Bersiap naik kendaraan"><figcaption>Bersiap naik kendaraan</figcaption></figure>
+    <figure data-i="224"><img loading="lazy" src="foto-galeri-web/2015-225.jpg" alt="Foto bersama di Taman Kali Progo"><figcaption>Foto bersama di Taman Kali Progo</figcaption></figure>
+  </div>
+</section>
+<section class="yr" data-y="2016">
+  <div class="yr-head"><h2>2016</h2><span>17 foto · Kegiatan Harian · Kunjungan Kantor Pos · Milad ke-5 & Akhirussanah</span></div>
+  <h3 class="keg"><i class="fa-solid fa-camera-retro"></i> Kegiatan Harian</h3>
+  <div class="grid">
+    <figure data-i="45"><img loading="lazy" src="foto-galeri-web/2016-046.jpg" alt="Kegiatan Harian"><figcaption>Kegiatan Harian</figcaption></figure>
+    <figure data-i="46"><img loading="lazy" src="foto-galeri-web/2016-047.jpg" alt="Membiasakan cuci tangan"><figcaption>Membiasakan cuci tangan</figcaption></figure>
+    <figure data-i="47"><img loading="lazy" src="foto-galeri-web/2016-048.jpg" alt="Kegiatan Harian"><figcaption>Kegiatan Harian</figcaption></figure>
+    <figure data-i="48"><img loading="lazy" src="foto-galeri-web/2016-049.jpg" alt="Bermain lompat ban"><figcaption>Bermain lompat ban</figcaption></figure>
+    <figure data-i="49"><img loading="lazy" src="foto-galeri-web/2016-050.jpg" alt="Kegiatan Harian"><figcaption>Kegiatan Harian</figcaption></figure>
+    <figure data-i="50"><img loading="lazy" src="foto-galeri-web/2016-051.jpg" alt="Kegiatan Harian"><figcaption>Kegiatan Harian</figcaption></figure>
+  </div>
+  <h3 class="keg"><i class="fa-solid fa-camera-retro"></i> Kunjungan Kantor Pos</h3>
+  <div class="grid">
+    <figure data-i="51"><img loading="lazy" src="foto-galeri-web/2016-052.jpg" alt="Berkunjung ke Kantor Pos"><figcaption>Berkunjung ke Kantor Pos</figcaption></figure>
+    <figure data-i="52"><img loading="lazy" src="foto-galeri-web/2016-053.jpg" alt="Kunjungan Kantor Pos"><figcaption>Kunjungan Kantor Pos</figcaption></figure>
+    <figure data-i="53"><img loading="lazy" src="foto-galeri-web/2016-054.jpg" alt="Belajar menempel perangko"><figcaption>Belajar menempel perangko</figcaption></figure>
+    <figure data-i="54"><img loading="lazy" src="foto-galeri-web/2016-055.jpg" alt="Kunjungan Kantor Pos"><figcaption>Kunjungan Kantor Pos</figcaption></figure>
+    <figure data-i="55"><img loading="lazy" src="foto-galeri-web/2016-056.jpg" alt="Melihat motor pengantar pos"><figcaption>Melihat motor pengantar pos</figcaption></figure>
+    <figure data-i="56"><img loading="lazy" src="foto-galeri-web/2016-057.jpg" alt="Kunjungan Kantor Pos"><figcaption>Kunjungan Kantor Pos</figcaption></figure>
+  </div>
+  <h3 class="keg"><i class="fa-solid fa-camera-retro"></i> Milad ke-5 &amp; Akhirussanah</h3>
+  <div class="grid">
+    <figure data-i="57"><img loading="lazy" src="foto-galeri-web/2016-058.jpg" alt="Milad ke-5 PAUD Hebat"><figcaption>Milad ke-5 PAUD Hebat</figcaption></figure>
+    <figure data-i="58"><img loading="lazy" src="foto-galeri-web/2016-059.jpg" alt="Milad ke-5 &amp; Akhirussanah"><figcaption>Milad ke-5 &amp; Akhirussanah</figcaption></figure>
+    <figure data-i="59"><img loading="lazy" src="foto-galeri-web/2016-060.jpg" alt="Menampilkan tarian"><figcaption>Menampilkan tarian</figcaption></figure>
+    <figure data-i="60"><img loading="lazy" src="foto-galeri-web/2016-061.jpg" alt="Milad ke-5 &amp; Akhirussanah"><figcaption>Milad ke-5 &amp; Akhirussanah</figcaption></figure>
+    <figure data-i="61"><img loading="lazy" src="foto-galeri-web/2016-062.jpg" alt="Milad ke-5 &amp; Akhirussanah"><figcaption>Milad ke-5 &amp; Akhirussanah</figcaption></figure>
+  </div>
+</section>
+<section class="yr" data-y="2017">
+  <div class="yr-head"><h2>2017</h2><span>15 foto · Bermain & Membaca · Kunjungan Kecamatan</span></div>
+  <h3 class="keg"><i class="fa-solid fa-camera-retro"></i> Bermain &amp; Membaca</h3>
+  <div class="grid">
+    <figure data-i="62"><img loading="lazy" src="foto-galeri-web/2017-063.jpg" alt="Bermain &amp; Membaca"><figcaption>Bermain &amp; Membaca</figcaption></figure>
+    <figure data-i="63"><img loading="lazy" src="foto-galeri-web/2017-064.jpg" alt="Bermain &amp; Membaca"><figcaption>Bermain &amp; Membaca</figcaption></figure>
+    <figure data-i="64"><img loading="lazy" src="foto-galeri-web/2017-065.jpg" alt="Asyik membaca buku cerita"><figcaption>Asyik membaca buku cerita</figcaption></figure>
+    <figure data-i="65"><img loading="lazy" src="foto-galeri-web/2017-066.jpg" alt="Bermain egrang batok"><figcaption>Bermain egrang batok</figcaption></figure>
+    <figure data-i="66"><img loading="lazy" src="foto-galeri-web/2017-067.jpg" alt="Bermain &amp; Membaca"><figcaption>Bermain &amp; Membaca</figcaption></figure>
+    <figure data-i="67"><img loading="lazy" src="foto-galeri-web/2017-068.jpg" alt="Bermain &amp; Membaca"><figcaption>Bermain &amp; Membaca</figcaption></figure>
+  </div>
+  <h3 class="keg"><i class="fa-solid fa-camera-retro"></i> Kunjungan Kecamatan</h3>
+  <div class="grid">
+    <figure data-i="68"><img loading="lazy" src="foto-galeri-web/2017-069.jpg" alt="Kunjungan Kecamatan"><figcaption>Kunjungan Kecamatan</figcaption></figure>
+    <figure data-i="69"><img loading="lazy" src="foto-galeri-web/2017-070.jpg" alt="Kunjungan Kecamatan"><figcaption>Kunjungan Kecamatan</figcaption></figure>
+    <figure data-i="70"><img loading="lazy" src="foto-galeri-web/2017-071.jpg" alt="Kunjungan Kecamatan"><figcaption>Kunjungan Kecamatan</figcaption></figure>
+    <figure data-i="71"><img loading="lazy" src="foto-galeri-web/2017-072.jpg" alt="Kunjungan Kecamatan"><figcaption>Kunjungan Kecamatan</figcaption></figure>
+    <figure data-i="72"><img loading="lazy" src="foto-galeri-web/2017-073.jpg" alt="Kunjungan Kecamatan"><figcaption>Kunjungan Kecamatan</figcaption></figure>
+    <figure data-i="73"><img loading="lazy" src="foto-galeri-web/2017-074.jpg" alt="Kunjungan Kecamatan"><figcaption>Kunjungan Kecamatan</figcaption></figure>
+    <figure data-i="74"><img loading="lazy" src="foto-galeri-web/2017-075.jpg" alt="Melihat ruang kerja kantor kecamatan"><figcaption>Melihat ruang kerja kantor kecamatan</figcaption></figure>
+    <figure data-i="75"><img loading="lazy" src="foto-galeri-web/2017-076.jpg" alt="Bermain di halaman kantor"><figcaption>Bermain di halaman kantor</figcaption></figure>
+    <figure data-i="76"><img loading="lazy" src="foto-galeri-web/2017-077.jpg" alt="Foto bersama di kantor kecamatan"><figcaption>Foto bersama di kantor kecamatan</figcaption></figure>
+  </div>
+</section>
+<section class="yr" data-y="2018">
+  <div class="yr-head"><h2>2018</h2><span>20 foto · Family Gathering · KBM & Gebyar PAUD · Kegiatan Harian · Launching Temanggung TV</span></div>
+  <h3 class="keg"><i class="fa-solid fa-camera-retro"></i> Family Gathering</h3>
+  <div class="grid">
+    <figure data-i="77"><img loading="lazy" src="foto-galeri-web/2018-078.jpg" alt="Family Gathering keluarga besar PAUD Hebat"><figcaption>Family Gathering keluarga besar PAUD Hebat</figcaption></figure>
+    <figure data-i="78"><img loading="lazy" src="foto-galeri-web/2018-079.jpg" alt="Family Gathering"><figcaption>Family Gathering</figcaption></figure>
+    <figure data-i="79"><img loading="lazy" src="foto-galeri-web/2018-080.jpg" alt="Family Gathering"><figcaption>Family Gathering</figcaption></figure>
+    <figure data-i="80"><img loading="lazy" src="foto-galeri-web/2018-081.jpg" alt="Belajar sambil berwisata"><figcaption>Belajar sambil berwisata</figcaption></figure>
+    <figure data-i="81"><img loading="lazy" src="foto-galeri-web/2018-082.jpg" alt="Family Gathering"><figcaption>Family Gathering</figcaption></figure>
+  </div>
+  <h3 class="keg"><i class="fa-solid fa-camera-retro"></i> KBM &amp; Gebyar PAUD</h3>
+  <div class="grid">
+    <figure data-i="82"><img loading="lazy" src="foto-galeri-web/2018-083.jpg" alt="Gebyar PAUD Kabupaten Temanggung"><figcaption>Gebyar PAUD Kabupaten Temanggung</figcaption></figure>
+    <figure data-i="83"><img loading="lazy" src="foto-galeri-web/2018-084.jpg" alt="KBM &amp; Gebyar PAUD"><figcaption>KBM &amp; Gebyar PAUD</figcaption></figure>
+    <figure data-i="84"><img loading="lazy" src="foto-galeri-web/2018-085.jpg" alt="Foto bersama di depan sekolah"><figcaption>Foto bersama di depan sekolah</figcaption></figure>
+    <figure data-i="85"><img loading="lazy" src="foto-galeri-web/2018-086.jpg" alt="Latihan drumband"><figcaption>Latihan drumband</figcaption></figure>
+    <figure data-i="86"><img loading="lazy" src="foto-galeri-web/2018-087.jpg" alt="KBM &amp; Gebyar PAUD"><figcaption>KBM &amp; Gebyar PAUD</figcaption></figure>
+    <figure data-i="87"><img loading="lazy" src="foto-galeri-web/2018-088.jpg" alt="KBM &amp; Gebyar PAUD"><figcaption>KBM &amp; Gebyar PAUD</figcaption></figure>
+  </div>
+  <h3 class="keg"><i class="fa-solid fa-camera-retro"></i> Kegiatan Harian</h3>
+  <div class="grid">
+    <figure data-i="88"><img loading="lazy" src="foto-galeri-web/2018-089.jpg" alt="Kegiatan Harian"><figcaption>Kegiatan Harian</figcaption></figure>
+    <figure data-i="89"><img loading="lazy" src="foto-galeri-web/2018-090.jpg" alt="Belajar hidup bersih"><figcaption>Belajar hidup bersih</figcaption></figure>
+    <figure data-i="90"><img loading="lazy" src="foto-galeri-web/2018-091.jpg" alt="Busana muslim ceria"><figcaption>Busana muslim ceria</figcaption></figure>
+    <figure data-i="91"><img loading="lazy" src="foto-galeri-web/2018-092.jpg" alt="Kegiatan keagamaan"><figcaption>Kegiatan keagamaan</figcaption></figure>
+    <figure data-i="92"><img loading="lazy" src="foto-galeri-web/2018-093.jpg" alt="Kegiatan Harian"><figcaption>Kegiatan Harian</figcaption></figure>
+    <figure data-i="93"><img loading="lazy" src="foto-galeri-web/2018-094.jpg" alt="Kegiatan Harian"><figcaption>Kegiatan Harian</figcaption></figure>
+    <figure data-i="94"><img loading="lazy" src="foto-galeri-web/2018-095.jpg" alt="Kegiatan Harian"><figcaption>Kegiatan Harian</figcaption></figure>
+  </div>
+  <h3 class="keg"><i class="fa-solid fa-camera-retro"></i> Launching Temanggung TV</h3>
+  <div class="grid">
+    <figure data-i="95"><img loading="lazy" src="foto-galeri-web/2018-096.jpg" alt="Undangan Launching Temanggung TV"><figcaption>Undangan Launching Temanggung TV</figcaption></figure>
+    <figure data-i="96"><img loading="lazy" src="foto-galeri-web/2018-097.jpg" alt="Tampil di studio televisi"><figcaption>Tampil di studio televisi</figcaption></figure>
+  </div>
+</section>
+<section class="yr" data-y="2019-2021">
+  <div class="yr-head"><h2>2019–2021</h2><span>18 foto · Belajar di Masa Pandemi · Outing Class ke Peternakan · Panggung Temanggung TV</span></div>
+  <h3 class="keg"><i class="fa-solid fa-camera-retro"></i> Belajar di Masa Pandemi</h3>
+  <div class="grid">
+    <figure data-i="97"><img loading="lazy" src="foto-galeri-web/2019-2021-098.jpg" alt="Belajar di Masa Pandemi"><figcaption>Belajar di Masa Pandemi</figcaption></figure>
+    <figure data-i="98"><img loading="lazy" src="foto-galeri-web/2019-2021-099.jpg" alt="Belajar di Masa Pandemi"><figcaption>Belajar di Masa Pandemi</figcaption></figure>
+    <figure data-i="99"><img loading="lazy" src="foto-galeri-web/2019-2021-100.jpg" alt="Belajar di Masa Pandemi"><figcaption>Belajar di Masa Pandemi</figcaption></figure>
+    <figure data-i="100"><img loading="lazy" src="foto-galeri-web/2019-2021-101.jpg" alt="Belajar di Masa Pandemi"><figcaption>Belajar di Masa Pandemi</figcaption></figure>
+    <figure data-i="101"><img loading="lazy" src="foto-galeri-web/2019-2021-102.jpg" alt="Bangga dengan hasil karya"><figcaption>Bangga dengan hasil karya</figcaption></figure>
+    <figure data-i="102"><img loading="lazy" src="foto-galeri-web/2019-2021-103.jpg" alt="Tetap belajar di masa pandemi"><figcaption>Tetap belajar di masa pandemi</figcaption></figure>
+  </div>
+  <h3 class="keg"><i class="fa-solid fa-camera-retro"></i> Outing Class ke Peternakan</h3>
+  <div class="grid">
+    <figure data-i="103"><img loading="lazy" src="foto-galeri-web/2019-2021-104.jpg" alt="Melihat cara memerah susu sapi"><figcaption>Melihat cara memerah susu sapi</figcaption></figure>
+    <figure data-i="104"><img loading="lazy" src="foto-galeri-web/2019-2021-105.jpg" alt="Outing Class ke Peternakan"><figcaption>Outing Class ke Peternakan</figcaption></figure>
+    <figure data-i="105"><img loading="lazy" src="foto-galeri-web/2019-2021-106.jpg" alt="Outing Class ke Peternakan"><figcaption>Outing Class ke Peternakan</figcaption></figure>
+    <figure data-i="106"><img loading="lazy" src="foto-galeri-web/2019-2021-107.jpg" alt="Memberi makan sapi"><figcaption>Memberi makan sapi</figcaption></figure>
+    <figure data-i="107"><img loading="lazy" src="foto-galeri-web/2019-2021-108.jpg" alt="Berangkat bersama-sama"><figcaption>Berangkat bersama-sama</figcaption></figure>
+    <figure data-i="108"><img loading="lazy" src="foto-galeri-web/2019-2021-109.jpg" alt="Outing Class ke Peternakan"><figcaption>Outing Class ke Peternakan</figcaption></figure>
+    <figure data-i="109"><img loading="lazy" src="foto-galeri-web/2019-2021-110.jpg" alt="Outing Class ke Peternakan"><figcaption>Outing Class ke Peternakan</figcaption></figure>
+  </div>
+  <h3 class="keg"><i class="fa-solid fa-camera-retro"></i> Panggung Temanggung TV</h3>
+  <div class="grid">
+    <figure data-i="110"><img loading="lazy" src="foto-galeri-web/2019-2021-111.jpg" alt="Panggung Temanggung TV"><figcaption>Panggung Temanggung TV</figcaption></figure>
+    <figure data-i="111"><img loading="lazy" src="foto-galeri-web/2019-2021-112.jpg" alt="Panggung Temanggung TV"><figcaption>Panggung Temanggung TV</figcaption></figure>
+    <figure data-i="112"><img loading="lazy" src="foto-galeri-web/2019-2021-113.jpg" alt="Berani bernyanyi di panggung"><figcaption>Berani bernyanyi di panggung</figcaption></figure>
+    <figure data-i="113"><img loading="lazy" src="foto-galeri-web/2019-2021-114.jpg" alt="Foto bersama seluruh keluarga PAUD Hebat"><figcaption>Foto bersama seluruh keluarga PAUD Hebat</figcaption></figure>
+    <figure data-i="114"><img loading="lazy" src="foto-galeri-web/2019-2021-115.jpg" alt="Panggung Temanggung TV"><figcaption>Panggung Temanggung TV</figcaption></figure>
+  </div>
+</section>
+<section class="yr" data-y="2022">
+  <div class="yr-head"><h2>2022</h2><span>16 foto · Kegiatan Kelas · Milad PAUD Hebat</span></div>
+  <h3 class="keg"><i class="fa-solid fa-camera-retro"></i> Kegiatan Kelas</h3>
+  <div class="grid">
+    <figure data-i="115"><img loading="lazy" src="foto-galeri-web/2022-116.jpg" alt="Kegiatan Kelas"><figcaption>Kegiatan Kelas</figcaption></figure>
+    <figure data-i="116"><img loading="lazy" src="foto-galeri-web/2022-117.jpg" alt="Belajar praktik sholat"><figcaption>Belajar praktik sholat</figcaption></figure>
+    <figure data-i="117"><img loading="lazy" src="foto-galeri-web/2022-118.jpg" alt="Belajar praktik sholat"><figcaption>Belajar praktik sholat</figcaption></figure>
+    <figure data-i="118"><img loading="lazy" src="foto-galeri-web/2022-119.jpg" alt="Kegiatan Kelas"><figcaption>Kegiatan Kelas</figcaption></figure>
+    <figure data-i="119"><img loading="lazy" src="foto-galeri-web/2022-120.jpg" alt="Bangga dengan hasil karya"><figcaption>Bangga dengan hasil karya</figcaption></figure>
+    <figure data-i="120"><img loading="lazy" src="foto-galeri-web/2022-121.jpg" alt="Kegiatan Kelas"><figcaption>Kegiatan Kelas</figcaption></figure>
+    <figure data-i="121"><img loading="lazy" src="foto-galeri-web/2022-122.jpg" alt="Kegiatan Kelas"><figcaption>Kegiatan Kelas</figcaption></figure>
+    <figure data-i="122"><img loading="lazy" src="foto-galeri-web/2022-123.jpg" alt="Kegiatan Kelas"><figcaption>Kegiatan Kelas</figcaption></figure>
+    <figure data-i="123"><img loading="lazy" src="foto-galeri-web/2022-124.jpg" alt="Kegiatan Kelas"><figcaption>Kegiatan Kelas</figcaption></figure>
+    <figure data-i="124"><img loading="lazy" src="foto-galeri-web/2022-125.jpg" alt="Kegiatan Kelas"><figcaption>Kegiatan Kelas</figcaption></figure>
+    <figure data-i="125"><img loading="lazy" src="foto-galeri-web/2022-126.jpg" alt="Belajar menulis di papan tulis"><figcaption>Belajar menulis di papan tulis</figcaption></figure>
+    <figure data-i="126"><img loading="lazy" src="foto-galeri-web/2022-127.jpg" alt="Kegiatan Kelas"><figcaption>Kegiatan Kelas</figcaption></figure>
+    <figure data-i="127"><img loading="lazy" src="foto-galeri-web/2022-128.jpg" alt="Kegiatan Kelas"><figcaption>Kegiatan Kelas</figcaption></figure>
+    <figure data-i="128"><img loading="lazy" src="foto-galeri-web/2022-129.jpg" alt="Seragam pelaut ceria"><figcaption>Seragam pelaut ceria</figcaption></figure>
+    <figure data-i="129"><img loading="lazy" src="foto-galeri-web/2022-130.jpg" alt="Kegiatan Kelas"><figcaption>Kegiatan Kelas</figcaption></figure>
+  </div>
+  <h3 class="keg"><i class="fa-solid fa-camera-retro"></i> Milad PAUD Hebat</h3>
+  <div class="grid">
+    <figure data-i="147"><img loading="lazy" src="foto-galeri-web/2026-148.jpg" alt="Panggung Milad PAUD Hebat"><figcaption>Panggung Milad PAUD Hebat</figcaption></figure>
+  </div>
+</section>
+<section class="yr" data-y="2023">
+  <div class="yr-head"><h2>2023</h2><span>10 foto · Kegiatan Kelas · Acara Sekolah · Peringatan Hari Ibu</span></div>
+  <h3 class="keg"><i class="fa-solid fa-camera-retro"></i> Kegiatan Kelas</h3>
+  <div class="grid">
+    <figure data-i="225"><img loading="lazy" src="foto-galeri-web/2023-226.jpg" alt="Pembiasaan pagi bersama di kelas"><figcaption>Pembiasaan pagi bersama di kelas</figcaption></figure>
+    <figure data-i="226"><img loading="lazy" src="foto-galeri-web/2023-227.jpg" alt="Belajar berkelompok dengan media warna"><figcaption>Belajar berkelompok dengan media warna</figcaption></figure>
+    <figure data-i="227"><img loading="lazy" src="foto-galeri-web/2023-228.jpg" alt="Dibantu bunda guru merapikan seragam"><figcaption>Dibantu bunda guru merapikan seragam</figcaption></figure>
+  </div>
+  <h3 class="keg"><i class="fa-solid fa-camera-retro"></i> Acara Sekolah</h3>
+  <div class="grid">
+    <figure data-i="228"><img loading="lazy" src="foto-galeri-web/2023-229.jpg" alt="Pentas Seni dan Milad ke-12 PAUD Hebat"><figcaption>Pentas Seni dan Milad ke-12 PAUD Hebat</figcaption></figure>
+    <figure data-i="229"><img loading="lazy" src="foto-galeri-web/2023-230.jpg" alt="Halal bi Halal keluarga besar PAUD Hebat"><figcaption>Halal bi Halal keluarga besar PAUD Hebat</figcaption></figure>
+  </div>
+  <h3 class="keg"><i class="fa-solid fa-camera-retro"></i> Peringatan Hari Ibu</h3>
+  <div class="grid">
+    <figure data-i="230"><img loading="lazy" src="foto-galeri-web/2023-231.jpg" alt="Peringatan Hari Ibu di panggung sekolah"><figcaption>Peringatan Hari Ibu di panggung sekolah</figcaption></figure>
+    <figure data-i="231"><img loading="lazy" src="foto-galeri-web/2023-232.jpg" alt="Memberi setangkai bunga untuk ibu"><figcaption>Memberi setangkai bunga untuk ibu</figcaption></figure>
+    <figure data-i="232"><img loading="lazy" src="foto-galeri-web/2023-233.jpg" alt="Menyerahkan hadiah untuk ibu"><figcaption>Menyerahkan hadiah untuk ibu</figcaption></figure>
+    <figure data-i="233"><img loading="lazy" src="foto-galeri-web/2023-234.jpg" alt="Suasana acara Hari Ibu"><figcaption>Suasana acara Hari Ibu</figcaption></figure>
+    <figure data-i="234"><img loading="lazy" src="foto-galeri-web/2023-235.jpg" alt="Bergantian menyampaikan ucapan untuk ibu"><figcaption>Bergantian menyampaikan ucapan untuk ibu</figcaption></figure>
+  </div>
+</section>
+<section class="yr" data-y="2024">
+  <div class="yr-head"><h2>2024</h2><span>16 foto · Akhirussanah</span></div>
+  <h3 class="keg"><i class="fa-solid fa-camera-retro"></i> Akhirussanah</h3>
+  <div class="grid">
+    <figure data-i="130"><img loading="lazy" src="foto-galeri-web/2024-131.jpg" alt="Panggung Akhirussanah"><figcaption>Panggung Akhirussanah</figcaption></figure>
+    <figure data-i="131"><img loading="lazy" src="foto-galeri-web/2024-132.jpg" alt="Didampingi guru saat tampil"><figcaption>Didampingi guru saat tampil</figcaption></figure>
+    <figure data-i="132"><img loading="lazy" src="foto-galeri-web/2024-133.jpg" alt="Akhirussanah"><figcaption>Akhirussanah</figcaption></figure>
+    <figure data-i="133"><img loading="lazy" src="foto-galeri-web/2024-134.jpg" alt="Akhirussanah"><figcaption>Akhirussanah</figcaption></figure>
+    <figure data-i="134"><img loading="lazy" src="foto-galeri-web/2024-135.jpg" alt="Orang tua menyaksikan"><figcaption>Orang tua menyaksikan</figcaption></figure>
+    <figure data-i="135"><img loading="lazy" src="foto-galeri-web/2024-136.jpg" alt="Akhirussanah"><figcaption>Akhirussanah</figcaption></figure>
+    <figure data-i="136"><img loading="lazy" src="foto-galeri-web/2024-137.jpg" alt="Akhirussanah"><figcaption>Akhirussanah</figcaption></figure>
+    <figure data-i="137"><img loading="lazy" src="foto-galeri-web/2024-138.jpg" alt="Akhirussanah"><figcaption>Akhirussanah</figcaption></figure>
+    <figure data-i="138"><img loading="lazy" src="foto-galeri-web/2024-139.jpg" alt="Berani tampil membawa mikrofon"><figcaption>Berani tampil membawa mikrofon</figcaption></figure>
+    <figure data-i="139"><img loading="lazy" src="foto-galeri-web/2024-140.jpg" alt="Akhirussanah"><figcaption>Akhirussanah</figcaption></figure>
+    <figure data-i="140"><img loading="lazy" src="foto-galeri-web/2024-141.jpg" alt="Melangkah ke panggung"><figcaption>Melangkah ke panggung</figcaption></figure>
+    <figure data-i="141"><img loading="lazy" src="foto-galeri-web/2024-142.jpg" alt="Akhirussanah"><figcaption>Akhirussanah</figcaption></figure>
+    <figure data-i="142"><img loading="lazy" src="foto-galeri-web/2024-143.jpg" alt="Menyanyi bersama"><figcaption>Menyanyi bersama</figcaption></figure>
+    <figure data-i="143"><img loading="lazy" src="foto-galeri-web/2024-144.jpg" alt="Akhirussanah"><figcaption>Akhirussanah</figcaption></figure>
+    <figure data-i="144"><img loading="lazy" src="foto-galeri-web/2024-145.jpg" alt="Tampil bersama teman"><figcaption>Tampil bersama teman</figcaption></figure>
+    <figure data-i="145"><img loading="lazy" src="foto-galeri-web/2024-146.jpg" alt="Akhirussanah"><figcaption>Akhirussanah</figcaption></figure>
+  </div>
+</section>
+<section class="yr" data-y="2025">
+  <div class="yr-head"><h2>2025</h2><span>20 foto · Kegiatan Kelas · Kegiatan Harian · Panggung & Perayaan · Outing Class · Pentas Seni Akhirussanah · Kunjungan Belajar · Manasik Haji</span></div>
+  <h3 class="keg"><i class="fa-solid fa-camera-retro"></i> Kegiatan Kelas</h3>
+  <div class="grid">
+    <figure data-i="161"><img loading="lazy" src="foto-galeri-web/2025-162.jpg" alt="Bermain dan belajar bersama teman"><figcaption>Bermain dan belajar bersama teman</figcaption></figure>
+  </div>
+  <h3 class="keg"><i class="fa-solid fa-camera-retro"></i> Kegiatan Harian</h3>
+  <div class="grid">
+    <figure data-i="162"><img loading="lazy" src="foto-galeri-web/2025-163.jpg" alt="Makan bersama di kelas"><figcaption>Makan bersama di kelas</figcaption></figure>
+    <figure data-i="260"><img loading="lazy" src="foto-galeri-web/2025-263.jpg" alt="Makan bergizi bersama di sekolah"><figcaption>Makan bergizi bersama di sekolah</figcaption></figure>
+    <figure data-i="261"><img loading="lazy" src="foto-galeri-web/2025-264.jpg" alt="Masa pengenalan lingkungan sekolah"><figcaption>Masa pengenalan lingkungan sekolah</figcaption></figure>
+  </div>
+  <h3 class="keg"><i class="fa-solid fa-camera-retro"></i> Panggung &amp; Perayaan</h3>
+  <div class="grid">
+    <figure data-i="163"><img loading="lazy" src="foto-galeri-web/2025-164.jpg" alt="Kegiatan Ramadhan Hebat"><figcaption>Kegiatan Ramadhan Hebat</figcaption></figure>
+    <figure data-i="164"><img loading="lazy" src="foto-galeri-web/2025-165.jpg" alt="Foto bersama seluruh kelas"><figcaption>Foto bersama seluruh kelas</figcaption></figure>
+    <figure data-i="262"><img loading="lazy" src="foto-galeri-web/2025-265.jpg" alt="Tampil bersama dengan kostum lucu"><figcaption>Tampil bersama dengan kostum lucu</figcaption></figure>
+  </div>
+  <h3 class="keg"><i class="fa-solid fa-camera-retro"></i> Outing Class</h3>
+  <div class="grid">
+    <figure data-i="165"><img loading="lazy" src="foto-galeri-web/2025-166.jpg" alt="Kunjungan ke Yogyakarta International Airport"><figcaption>Kunjungan ke Yogyakarta International Airport</figcaption></figure>
+    <figure data-i="256"><img loading="lazy" src="foto-galeri-web/2025-259.jpg" alt="Mendengarkan arahan sebelum bermain"><figcaption>Mendengarkan arahan sebelum bermain</figcaption></figure>
+    <figure data-i="257"><img loading="lazy" src="foto-galeri-web/2025-260.jpg" alt="Seru-seruan bermain bola di kolam lumpur"><figcaption>Seru-seruan bermain bola di kolam lumpur</figcaption></figure>
+    <figure data-i="258"><img loading="lazy" src="foto-galeri-web/2025-261.jpg" alt="Perjalanan menuju lokasi kegiatan"><figcaption>Perjalanan menuju lokasi kegiatan</figcaption></figure>
+  </div>
+  <h3 class="keg"><i class="fa-solid fa-camera-retro"></i> Pentas Seni Akhirussanah</h3>
+  <div class="grid">
+    <figure data-i="242"><img loading="lazy" src="foto-galeri-web/2026-243.jpg" alt="Bernyanyi bersama di panggung"><figcaption>Bernyanyi bersama di panggung</figcaption></figure>
+    <figure data-i="243"><img loading="lazy" src="foto-galeri-web/2026-244.jpg" alt="Tampil satu kelas di panggung"><figcaption>Tampil satu kelas di panggung</figcaption></figure>
+    <figure data-i="244"><img loading="lazy" src="foto-galeri-web/2026-245.jpg" alt="Berkostum tumbuhan sebelum tampil"><figcaption>Berkostum tumbuhan sebelum tampil</figcaption></figure>
+  </div>
+  <h3 class="keg"><i class="fa-solid fa-camera-retro"></i> Kunjungan Belajar</h3>
+  <div class="grid">
+    <figure data-i="251"><img loading="lazy" src="foto-galeri-web/2025-254.jpg" alt="Mengenal pahlawan di Monumen Kaliprogo"><figcaption>Mengenal pahlawan di Monumen Kaliprogo</figcaption></figure>
+    <figure data-i="252"><img loading="lazy" src="foto-galeri-web/2025-255.jpg" alt="Berkunjung ke kantor polisi"><figcaption>Berkunjung ke kantor polisi</figcaption></figure>
+    <figure data-i="253"><img loading="lazy" src="foto-galeri-web/2025-256.jpg" alt="Melihat mobil pemadam kebakaran dari dekat"><figcaption>Melihat mobil pemadam kebakaran dari dekat</figcaption></figure>
+    <figure data-i="254"><img loading="lazy" src="foto-galeri-web/2025-257.jpg" alt="Membaca buku di perpustakaan daerah"><figcaption>Membaca buku di perpustakaan daerah</figcaption></figure>
+    <figure data-i="255"><img loading="lazy" src="foto-galeri-web/2025-258.jpg" alt="Memberanikan diri memegang ular"><figcaption>Memberanikan diri memegang ular</figcaption></figure>
+  </div>
+  <h3 class="keg"><i class="fa-solid fa-camera-retro"></i> Manasik Haji</h3>
+  <div class="grid">
+    <figure data-i="259"><img loading="lazy" src="foto-galeri-web/2025-262.jpg" alt="Praktik melempar jumrah"><figcaption>Praktik melempar jumrah</figcaption></figure>
+  </div>
+</section>
+<section class="yr" data-y="2026">
+  <div class="yr-head"><h2>2026</h2><span>42 foto · Kegiatan Harian · Outing Class · Kegiatan Kelas · Panggung & Perayaan · Outing Class ke Agro Eduwisata Putat · Manasik Haji & Pembiasaan Islami · Pentas Seni Bermain Bahagia Bersama Ibu</span></div>
+  <h3 class="keg"><i class="fa-solid fa-camera-retro"></i> Kegiatan Harian</h3>
+  <div class="grid">
+    <figure data-i="146"><img loading="lazy" src="foto-galeri-web/2026-147.jpg" alt="Belajar lewat kegiatan nyata"><figcaption>Belajar lewat kegiatan nyata</figcaption></figure>
+    <figure data-i="150"><img loading="lazy" src="foto-galeri-web/2026-151.jpg" alt="Bermain di halaman sekolah"><figcaption>Bermain di halaman sekolah</figcaption></figure>
+    <figure data-i="154"><img loading="lazy" src="foto-galeri-web/2026-155.jpg" alt="Bermain bersama di luar kelas"><figcaption>Bermain bersama di luar kelas</figcaption></figure>
+    <figure data-i="160"><img loading="lazy" src="foto-galeri-web/2026-161.jpg" alt="Bermain peran bersama teman"><figcaption>Bermain peran bersama teman</figcaption></figure>
+    <figure data-i="247"><img loading="lazy" src="foto-galeri-web/2026-250.jpg" alt="Minum jus bersama di sekolah"><figcaption>Minum jus bersama di sekolah</figcaption></figure>
+    <figure data-i="248"><img loading="lazy" src="foto-galeri-web/2026-251.jpg" alt="Makan bersama beralaskan tikar"><figcaption>Makan bersama beralaskan tikar</figcaption></figure>
+    <figure data-i="249"><img loading="lazy" src="foto-galeri-web/2026-252.jpg" alt="Bangga menunjukkan hasil karya"><figcaption>Bangga menunjukkan hasil karya</figcaption></figure>
+    <figure data-i="250"><img loading="lazy" src="foto-galeri-web/2026-253.jpg" alt="Foto bersama bunda guru di tepi danau"><figcaption>Foto bersama bunda guru di tepi danau</figcaption></figure>
+  </div>
+  <h3 class="keg"><i class="fa-solid fa-camera-retro"></i> Outing Class</h3>
+  <div class="grid">
+    <figure data-i="148"><img loading="lazy" src="foto-galeri-web/2026-149.jpg" alt="Berenang bersama teman"><figcaption>Berenang bersama teman</figcaption></figure>
+    <figure data-i="149"><img loading="lazy" src="foto-galeri-web/2026-150.jpg" alt="Seru-seruan di wahana air"><figcaption>Seru-seruan di wahana air</figcaption></figure>
+    <figure data-i="159"><img loading="lazy" src="foto-galeri-web/2026-160.jpg" alt="Foto bersama saat kunjungan"><figcaption>Foto bersama saat kunjungan</figcaption></figure>
+  </div>
+  <h3 class="keg"><i class="fa-solid fa-camera-retro"></i> Kegiatan Kelas</h3>
+  <div class="grid">
+    <figure data-i="151"><img loading="lazy" src="foto-galeri-web/2026-152.jpg" alt="Belajar di meja kelompok"><figcaption>Belajar di meja kelompok</figcaption></figure>
+    <figure data-i="152"><img loading="lazy" src="foto-galeri-web/2026-153.jpg" alt="Praktik memasak sederhana"><figcaption>Praktik memasak sederhana</figcaption></figure>
+    <figure data-i="153"><img loading="lazy" src="foto-galeri-web/2026-154.jpg" alt="Ruang kelas yang nyaman"><figcaption>Ruang kelas yang nyaman</figcaption></figure>
+  </div>
+  <h3 class="keg"><i class="fa-solid fa-camera-retro"></i> Panggung &amp; Perayaan</h3>
+  <div class="grid">
+    <figure data-i="155"><img loading="lazy" src="foto-galeri-web/2026-156.jpg" alt="Karnaval busana profesi"><figcaption>Karnaval busana profesi</figcaption></figure>
+    <figure data-i="156"><img loading="lazy" src="foto-galeri-web/2026-157.jpg" alt="Karnaval bersama satu sekolah"><figcaption>Karnaval bersama satu sekolah</figcaption></figure>
+    <figure data-i="157"><img loading="lazy" src="foto-galeri-web/2026-158.jpg" alt="Pawai di depan gedung sekolah"><figcaption>Pawai di depan gedung sekolah</figcaption></figure>
+    <figure data-i="158"><img loading="lazy" src="foto-galeri-web/2026-159.jpg" alt="Berkumpul sebelum pawai"><figcaption>Berkumpul sebelum pawai</figcaption></figure>
+  </div>
+  <h3 class="keg"><i class="fa-solid fa-camera-retro"></i> Outing Class ke Agro Eduwisata Putat</h3>
+  <div class="grid">
+    <figure data-i="235"><img loading="lazy" src="foto-galeri-web/2026-236.jpg" alt="Foto bersama di Agro Eduwisata Putat"><figcaption>Foto bersama di Agro Eduwisata Putat</figcaption></figure>
+    <figure data-i="236"><img loading="lazy" src="foto-galeri-web/2026-237.jpg" alt="Memberi makan domba"><figcaption>Memberi makan domba</figcaption></figure>
+    <figure data-i="237"><img loading="lazy" src="foto-galeri-web/2026-238.jpg" alt="Belajar menanam bibit di kebun"><figcaption>Belajar menanam bibit di kebun</figcaption></figure>
+    <figure data-i="238"><img loading="lazy" src="foto-galeri-web/2026-239.jpg" alt="Belajar memanah bersama pemandu"><figcaption>Belajar memanah bersama pemandu</figcaption></figure>
+    <figure data-i="239"><img loading="lazy" src="foto-galeri-web/2026-240.jpg" alt="Berani memanjat dinding panjat"><figcaption>Berani memanjat dinding panjat</figcaption></figure>
+    <figure data-i="240"><img loading="lazy" src="foto-galeri-web/2026-241.jpg" alt="Bergantian memberi rumput ke domba"><figcaption>Bergantian memberi rumput ke domba</figcaption></figure>
+    <figure data-i="241"><img loading="lazy" src="foto-galeri-web/2026-242.jpg" alt="Melihat kandang kelinci dari dekat"><figcaption>Melihat kandang kelinci dari dekat</figcaption></figure>
+  </div>
+  <h3 class="keg"><i class="fa-solid fa-camera-retro"></i> Manasik Haji &amp; Pembiasaan Islami</h3>
+  <div class="grid">
+    <figure data-i="245"><img loading="lazy" src="foto-galeri-web/2026-247.jpg" alt="Praktik manasik haji di sekolah"><figcaption>Praktik manasik haji di sekolah</figcaption></figure>
+    <figure data-i="246"><img loading="lazy" src="foto-galeri-web/2026-248.jpg" alt="Berbaris rapi berbusana putih"><figcaption>Berbaris rapi berbusana putih</figcaption></figure>
+  </div>
+  <h3 class="keg"><i class="fa-solid fa-camera-retro"></i> Pentas Seni Bermain Bahagia Bersama Ibu</h3>
+  <div class="grid">
+    <figure data-i="263"><img loading="lazy" src="foto-galeri-web/2026-266.jpg" alt="Tampil dengan kostum prajurit kecil"><figcaption>Tampil dengan kostum prajurit kecil</figcaption></figure>
+    <figure data-i="264"><img loading="lazy" src="foto-galeri-web/2026-267.jpg" alt="Foto bersama bunda guru di panggung"><figcaption>Foto bersama bunda guru di panggung</figcaption></figure>
+    <figure data-i="265"><img loading="lazy" src="foto-galeri-web/2026-268.jpg" alt="Bernyanyi dengan percaya diri"><figcaption>Bernyanyi dengan percaya diri</figcaption></figure>
+    <figure data-i="266"><img loading="lazy" src="foto-galeri-web/2026-269.jpg" alt="Berbaris menyanyikan lagu untuk ibu"><figcaption>Berbaris menyanyikan lagu untuk ibu</figcaption></figure>
+    <figure data-i="267"><img loading="lazy" src="foto-galeri-web/2026-270.jpg" alt="Kebersamaan anak dan bunda guru"><figcaption>Kebersamaan anak dan bunda guru</figcaption></figure>
+    <figure data-i="268"><img loading="lazy" src="foto-galeri-web/2026-271.jpg" alt="Penampilan rebana berbusana putih"><figcaption>Penampilan rebana berbusana putih</figcaption></figure>
+    <figure data-i="269"><img loading="lazy" src="foto-galeri-web/2026-272.jpg" alt="Menari dengan busana adat Jawa"><figcaption>Menari dengan busana adat Jawa</figcaption></figure>
+    <figure data-i="270"><img loading="lazy" src="foto-galeri-web/2026-273.jpg" alt="Bernyanyi bersama bunda di panggung"><figcaption>Bernyanyi bersama bunda di panggung</figcaption></figure>
+    <figure data-i="271"><img loading="lazy" src="foto-galeri-web/2026-274.jpg" alt="Trio penyanyi cilik beraksi"><figcaption>Trio penyanyi cilik beraksi</figcaption></figure>
+    <figure data-i="272"><img loading="lazy" src="foto-galeri-web/2026-275.jpg" alt="Foto bersama seluruh keluarga besar sekolah"><figcaption>Foto bersama seluruh keluarga besar sekolah</figcaption></figure>
+    <figure data-i="273"><img loading="lazy" src="foto-galeri-web/2026-276.jpg" alt="Tari kreasi dengan riasan panggung"><figcaption>Tari kreasi dengan riasan panggung</figcaption></figure>
+    <figure data-i="274"><img loading="lazy" src="foto-galeri-web/2026-277.jpg" alt="Gerakan tari yang penuh semangat"><figcaption>Gerakan tari yang penuh semangat</figcaption></figure>
+    <figure data-i="275"><img loading="lazy" src="foto-galeri-web/2026-278.jpg" alt="Seluruh anak tampil di panggung"><figcaption>Seluruh anak tampil di panggung</figcaption></figure>
+    <figure data-i="276"><img loading="lazy" src="foto-galeri-web/2026-279.jpg" alt="Anak dan ibu berkumpul di panggung"><figcaption>Anak dan ibu berkumpul di panggung</figcaption></figure>
+    <figure data-i="277"><img loading="lazy" src="foto-galeri-web/2026-280.jpg" alt="Memberi setangkai bunga untuk ibu"><figcaption>Memberi setangkai bunga untuk ibu</figcaption></figure>
+  </div>
+</section>
+</div>
+
+<div id="lb">
+  <span class="x">&times;</span>
+  <button class="arw prev"><i class="fa-solid fa-chevron-left"></i></button>
+  <img src="" alt="">
+  <div class="cap"></div>
+  <button class="arw next"><i class="fa-solid fa-chevron-right"></i></button>
+</div>
+
+<footer>
+  <div class="container">
+    <b>PAUD Terpadu TPA Hebat</b> · Gg. Djuwandi No. 353, Jampiroso, Temanggung · 0823-2585-5007<br>
+    Tumbuh Bahagia, Jadi Anak Hebat · Rumah Kedua Si Kecil di Temanggung<br>
+    <a href="https://whatsapp.com/channel/0029Vb28LRaBadmYBQWqHg0F" target="_blank">Ikuti Saluran WhatsApp TPA Hebat →</a>
+  </div>
+</footer>
+
+<button id="keAtas" type="button" aria-label="Kembali ke atas"><i class="fa-solid fa-chevron-up"></i></button>
+<a class="wa-float" href="https://wa.me/6282325855007?text=Assalamu%27alaikum%2C%20saya%20ingin%20bertanya%20tentang%20PAUD%20Terpadu%20TPA%20Hebat" target="_blank" title="Chat Admin"><i class="fa-brands fa-whatsapp"></i></a>
+
+<script>
+const DATA=[{"f": "2011-001.jpg", "c": "Kegiatan Harian", "y": "2011", "k": "Kegiatan Harian"}, {"f": "2011-002.jpg", "c": "Kegiatan Harian", "y": "2011", "k": "Kegiatan Harian"}, {"f": "2011-003.jpg", "c": "Bermain perosotan", "y": "2011", "k": "Kegiatan Harian"}, {"f": "2011-004.jpg", "c": "Kegiatan Harian", "y": "2011", "k": "Kegiatan Harian"}, {"f": "2011-005.jpg", "c": "Belajar melukis", "y": "2011", "k": "Kegiatan Harian"}, {"f": "2011-006.jpg", "c": "Kegiatan Harian", "y": "2011", "k": "Kegiatan Harian"}, {"f": "2011-007.jpg", "c": "Kegiatan Harian", "y": "2011", "k": "Kegiatan Harian"}, {"f": "2011-008.jpg", "c": "Papan nama Lembaga PAUD Hebat", "y": "2011", "k": "Kegiatan Harian"}, {"f": "2011-009.jpg", "c": "Bermain balok", "y": "2011", "k": "Kegiatan Harian"}, {"f": "2011-010.jpg", "c": "Karya wisata keliling Jampiroso", "y": "2011", "k": "Kegiatan Harian"}, {"f": "2011-011.jpg", "c": "Naik kereta wisata keliling kampung", "y": "2011", "k": "Kegiatan Harian"}, {"f": "2011-012.jpg", "c": "Kegiatan Harian", "y": "2011", "k": "Kegiatan Harian"}, {"f": "2011-013.jpg", "c": "Kegiatan Harian", "y": "2011", "k": "Kegiatan Harian"}, {"f": "2011-014.jpg", "c": "Kegiatan Harian", "y": "2011", "k": "Kegiatan Harian"}, {"f": "2011-015.jpg", "c": "Ruang bermain penuh warna", "y": "2011", "k": "Kegiatan Harian"}, {"f": "2012-016.jpg", "c": "Jalan-jalan keliling kampung", "y": "2012", "k": "Kegiatan & Pawai"}, {"f": "2012-017.jpg", "c": "Kunjungan petugas kepolisian", "y": "2012", "k": "Kegiatan & Pawai"}, {"f": "2012-018.jpg", "c": "Kegiatan & Pawai", "y": "2012", "k": "Kegiatan & Pawai"}, {"f": "2012-019.jpg", "c": "Kegiatan & Pawai", "y": "2012", "k": "Kegiatan & Pawai"}, {"f": "2012-020.jpg", "c": "Latihan menari", "y": "2012", "k": "Kegiatan & Pawai"}, {"f": "2012-021.jpg", "c": "Kegiatan & Pawai", "y": "2012", "k": "Kegiatan & Pawai"}, {"f": "2012-022.jpg", "c": "Kegiatan & Pawai", "y": "2012", "k": "Kegiatan & Pawai"}, {"f": "2012-023.jpg", "c": "Kegiatan & Pawai", "y": "2012", "k": "Kegiatan & Pawai"}, {"f": "2012-024.jpg", "c": "Bermain mandi bola", "y": "2012", "k": "Kegiatan & Pawai"}, {"f": "2012-025.jpg", "c": "Bermain air", "y": "2012", "k": "Kegiatan & Pawai"}, {"f": "2012-026.jpg", "c": "Papan nama buatan anak-anak", "y": "2012", "k": "Kegiatan & Pawai"}, {"f": "2012-027.jpg", "c": "Mengenal profesi", "y": "2012", "k": "Kegiatan & Pawai"}, {"f": "2012-028.jpg", "c": "Pawai bersama PAUD Hebat", "y": "2012", "k": "Kegiatan & Pawai"}, {"f": "2012-029.jpg", "c": "Pawai budaya", "y": "2012", "k": "Kegiatan & Pawai"}, {"f": "2012-030.jpg", "c": "Mengenal busana adat", "y": "2012", "k": "Kegiatan & Pawai"}, {"f": "2013-031.jpg", "c": "Kunjungan Kecamatan", "y": "2013", "k": "Kunjungan Kecamatan"}, {"f": "2013-032.jpg", "c": "Kunjungan Kecamatan", "y": "2013", "k": "Kunjungan Kecamatan"}, {"f": "2013-033.jpg", "c": "Kunjungan Kecamatan", "y": "2013", "k": "Kunjungan Kecamatan"}, {"f": "2013-034.jpg", "c": "Kunjungan Polres", "y": "2013", "k": "Kunjungan Polres"}, {"f": "2013-035.jpg", "c": "Kunjungan Polres", "y": "2013", "k": "Kunjungan Polres"}, {"f": "2013-036.jpg", "c": "Kunjungan Polres", "y": "2013", "k": "Kunjungan Polres"}, {"f": "2013-037.jpg", "c": "Kunjungan Polres", "y": "2013", "k": "Kunjungan Polres"}, {"f": "2013-038.jpg", "c": "Bertemu maskot", "y": "2013", "k": "Kunjungan Polres"}, {"f": "2013-039.jpg", "c": "Berkenalan dengan bapak polisi", "y": "2013", "k": "Kunjungan Polres"}, {"f": "2013-040.jpg", "c": "Kunjungan Polres", "y": "2013", "k": "Kunjungan Polres"}, {"f": "2013-041.jpg", "c": "Melihat kendaraan patroli", "y": "2013", "k": "Kunjungan Polres"}, {"f": "2013-042.jpg", "c": "Melihat mobil patroli", "y": "2013", "k": "Kunjungan Polres"}, {"f": "2013-043.jpg", "c": "Kunjungan Polres", "y": "2013", "k": "Kunjungan Polres"}, {"f": "2013-044.jpg", "c": "Melihat koleksi satwa", "y": "2013", "k": "Kunjungan Polres"}, {"f": "2013-045.jpg", "c": "Kunjungan Polres", "y": "2013", "k": "Kunjungan Polres"}, {"f": "2016-046.jpg", "c": "Kegiatan Harian", "y": "2016", "k": "Kegiatan Harian"}, {"f": "2016-047.jpg", "c": "Membiasakan cuci tangan", "y": "2016", "k": "Kegiatan Harian"}, {"f": "2016-048.jpg", "c": "Kegiatan Harian", "y": "2016", "k": "Kegiatan Harian"}, {"f": "2016-049.jpg", "c": "Bermain lompat ban", "y": "2016", "k": "Kegiatan Harian"}, {"f": "2016-050.jpg", "c": "Kegiatan Harian", "y": "2016", "k": "Kegiatan Harian"}, {"f": "2016-051.jpg", "c": "Kegiatan Harian", "y": "2016", "k": "Kegiatan Harian"}, {"f": "2016-052.jpg", "c": "Berkunjung ke Kantor Pos", "y": "2016", "k": "Kunjungan Kantor Pos"}, {"f": "2016-053.jpg", "c": "Kunjungan Kantor Pos", "y": "2016", "k": "Kunjungan Kantor Pos"}, {"f": "2016-054.jpg", "c": "Belajar menempel perangko", "y": "2016", "k": "Kunjungan Kantor Pos"}, {"f": "2016-055.jpg", "c": "Kunjungan Kantor Pos", "y": "2016", "k": "Kunjungan Kantor Pos"}, {"f": "2016-056.jpg", "c": "Melihat motor pengantar pos", "y": "2016", "k": "Kunjungan Kantor Pos"}, {"f": "2016-057.jpg", "c": "Kunjungan Kantor Pos", "y": "2016", "k": "Kunjungan Kantor Pos"}, {"f": "2016-058.jpg", "c": "Milad ke-5 PAUD Hebat", "y": "2016", "k": "Milad ke-5 & Akhirussanah"}, {"f": "2016-059.jpg", "c": "Milad ke-5 & Akhirussanah", "y": "2016", "k": "Milad ke-5 & Akhirussanah"}, {"f": "2016-060.jpg", "c": "Menampilkan tarian", "y": "2016", "k": "Milad ke-5 & Akhirussanah"}, {"f": "2016-061.jpg", "c": "Milad ke-5 & Akhirussanah", "y": "2016", "k": "Milad ke-5 & Akhirussanah"}, {"f": "2016-062.jpg", "c": "Milad ke-5 & Akhirussanah", "y": "2016", "k": "Milad ke-5 & Akhirussanah"}, {"f": "2017-063.jpg", "c": "Bermain & Membaca", "y": "2017", "k": "Bermain & Membaca"}, {"f": "2017-064.jpg", "c": "Bermain & Membaca", "y": "2017", "k": "Bermain & Membaca"}, {"f": "2017-065.jpg", "c": "Asyik membaca buku cerita", "y": "2017", "k": "Bermain & Membaca"}, {"f": "2017-066.jpg", "c": "Bermain egrang batok", "y": "2017", "k": "Bermain & Membaca"}, {"f": "2017-067.jpg", "c": "Bermain & Membaca", "y": "2017", "k": "Bermain & Membaca"}, {"f": "2017-068.jpg", "c": "Bermain & Membaca", "y": "2017", "k": "Bermain & Membaca"}, {"f": "2017-069.jpg", "c": "Kunjungan Kecamatan", "y": "2017", "k": "Kunjungan Kecamatan"}, {"f": "2017-070.jpg", "c": "Kunjungan Kecamatan", "y": "2017", "k": "Kunjungan Kecamatan"}, {"f": "2017-071.jpg", "c": "Kunjungan Kecamatan", "y": "2017", "k": "Kunjungan Kecamatan"}, {"f": "2017-072.jpg", "c": "Kunjungan Kecamatan", "y": "2017", "k": "Kunjungan Kecamatan"}, {"f": "2017-073.jpg", "c": "Kunjungan Kecamatan", "y": "2017", "k": "Kunjungan Kecamatan"}, {"f": "2017-074.jpg", "c": "Kunjungan Kecamatan", "y": "2017", "k": "Kunjungan Kecamatan"}, {"f": "2017-075.jpg", "c": "Melihat ruang kerja kantor kecamatan", "y": "2017", "k": "Kunjungan Kecamatan"}, {"f": "2017-076.jpg", "c": "Bermain di halaman kantor", "y": "2017", "k": "Kunjungan Kecamatan"}, {"f": "2017-077.jpg", "c": "Foto bersama di kantor kecamatan", "y": "2017", "k": "Kunjungan Kecamatan"}, {"f": "2018-078.jpg", "c": "Family Gathering keluarga besar PAUD Hebat", "y": "2018", "k": "Family Gathering"}, {"f": "2018-079.jpg", "c": "Family Gathering", "y": "2018", "k": "Family Gathering"}, {"f": "2018-080.jpg", "c": "Family Gathering", "y": "2018", "k": "Family Gathering"}, {"f": "2018-081.jpg", "c": "Belajar sambil berwisata", "y": "2018", "k": "Family Gathering"}, {"f": "2018-082.jpg", "c": "Family Gathering", "y": "2018", "k": "Family Gathering"}, {"f": "2018-083.jpg", "c": "Gebyar PAUD Kabupaten Temanggung", "y": "2018", "k": "KBM & Gebyar PAUD"}, {"f": "2018-084.jpg", "c": "KBM & Gebyar PAUD", "y": "2018", "k": "KBM & Gebyar PAUD"}, {"f": "2018-085.jpg", "c": "Foto bersama di depan sekolah", "y": "2018", "k": "KBM & Gebyar PAUD"}, {"f": "2018-086.jpg", "c": "Latihan drumband", "y": "2018", "k": "KBM & Gebyar PAUD"}, {"f": "2018-087.jpg", "c": "KBM & Gebyar PAUD", "y": "2018", "k": "KBM & Gebyar PAUD"}, {"f": "2018-088.jpg", "c": "KBM & Gebyar PAUD", "y": "2018", "k": "KBM & Gebyar PAUD"}, {"f": "2018-089.jpg", "c": "Kegiatan Harian", "y": "2018", "k": "Kegiatan Harian"}, {"f": "2018-090.jpg", "c": "Belajar hidup bersih", "y": "2018", "k": "Kegiatan Harian"}, {"f": "2018-091.jpg", "c": "Busana muslim ceria", "y": "2018", "k": "Kegiatan Harian"}, {"f": "2018-092.jpg", "c": "Kegiatan keagamaan", "y": "2018", "k": "Kegiatan Harian"}, {"f": "2018-093.jpg", "c": "Kegiatan Harian", "y": "2018", "k": "Kegiatan Harian"}, {"f": "2018-094.jpg", "c": "Kegiatan Harian", "y": "2018", "k": "Kegiatan Harian"}, {"f": "2018-095.jpg", "c": "Kegiatan Harian", "y": "2018", "k": "Kegiatan Harian"}, {"f": "2018-096.jpg", "c": "Undangan Launching Temanggung TV", "y": "2018", "k": "Launching Temanggung TV"}, {"f": "2018-097.jpg", "c": "Tampil di studio televisi", "y": "2018", "k": "Launching Temanggung TV"}, {"f": "2019-2021-098.jpg", "c": "Belajar di Masa Pandemi", "y": "2019–2021", "k": "Belajar di Masa Pandemi"}, {"f": "2019-2021-099.jpg", "c": "Belajar di Masa Pandemi", "y": "2019–2021", "k": "Belajar di Masa Pandemi"}, {"f": "2019-2021-100.jpg", "c": "Belajar di Masa Pandemi", "y": "2019–2021", "k": "Belajar di Masa Pandemi"}, {"f": "2019-2021-101.jpg", "c": "Belajar di Masa Pandemi", "y": "2019–2021", "k": "Belajar di Masa Pandemi"}, {"f": "2019-2021-102.jpg", "c": "Bangga dengan hasil karya", "y": "2019–2021", "k": "Belajar di Masa Pandemi"}, {"f": "2019-2021-103.jpg", "c": "Tetap belajar di masa pandemi", "y": "2019–2021", "k": "Belajar di Masa Pandemi"}, {"f": "2019-2021-104.jpg", "c": "Melihat cara memerah susu sapi", "y": "2019–2021", "k": "Outing Class ke Peternakan"}, {"f": "2019-2021-105.jpg", "c": "Outing Class ke Peternakan", "y": "2019–2021", "k": "Outing Class ke Peternakan"}, {"f": "2019-2021-106.jpg", "c": "Outing Class ke Peternakan", "y": "2019–2021", "k": "Outing Class ke Peternakan"}, {"f": "2019-2021-107.jpg", "c": "Memberi makan sapi", "y": "2019–2021", "k": "Outing Class ke Peternakan"}, {"f": "2019-2021-108.jpg", "c": "Berangkat bersama-sama", "y": "2019–2021", "k": "Outing Class ke Peternakan"}, {"f": "2019-2021-109.jpg", "c": "Outing Class ke Peternakan", "y": "2019–2021", "k": "Outing Class ke Peternakan"}, {"f": "2019-2021-110.jpg", "c": "Outing Class ke Peternakan", "y": "2019–2021", "k": "Outing Class ke Peternakan"}, {"f": "2019-2021-111.jpg", "c": "Panggung Temanggung TV", "y": "2019–2021", "k": "Panggung Temanggung TV"}, {"f": "2019-2021-112.jpg", "c": "Panggung Temanggung TV", "y": "2019–2021", "k": "Panggung Temanggung TV"}, {"f": "2019-2021-113.jpg", "c": "Berani bernyanyi di panggung", "y": "2019–2021", "k": "Panggung Temanggung TV"}, {"f": "2019-2021-114.jpg", "c": "Foto bersama seluruh keluarga PAUD Hebat", "y": "2019–2021", "k": "Panggung Temanggung TV"}, {"f": "2019-2021-115.jpg", "c": "Panggung Temanggung TV", "y": "2019–2021", "k": "Panggung Temanggung TV"}, {"f": "2022-116.jpg", "c": "Kegiatan Kelas", "y": "2022", "k": "Kegiatan Kelas"}, {"f": "2022-117.jpg", "c": "Belajar praktik sholat", "y": "2022", "k": "Kegiatan Kelas"}, {"f": "2022-118.jpg", "c": "Belajar praktik sholat", "y": "2022", "k": "Kegiatan Kelas"}, {"f": "2022-119.jpg", "c": "Kegiatan Kelas", "y": "2022", "k": "Kegiatan Kelas"}, {"f": "2022-120.jpg", "c": "Bangga dengan hasil karya", "y": "2022", "k": "Kegiatan Kelas"}, {"f": "2022-121.jpg", "c": "Kegiatan Kelas", "y": "2022", "k": "Kegiatan Kelas"}, {"f": "2022-122.jpg", "c": "Kegiatan Kelas", "y": "2022", "k": "Kegiatan Kelas"}, {"f": "2022-123.jpg", "c": "Kegiatan Kelas", "y": "2022", "k": "Kegiatan Kelas"}, {"f": "2022-124.jpg", "c": "Kegiatan Kelas", "y": "2022", "k": "Kegiatan Kelas"}, {"f": "2022-125.jpg", "c": "Kegiatan Kelas", "y": "2022", "k": "Kegiatan Kelas"}, {"f": "2022-126.jpg", "c": "Belajar menulis di papan tulis", "y": "2022", "k": "Kegiatan Kelas"}, {"f": "2022-127.jpg", "c": "Kegiatan Kelas", "y": "2022", "k": "Kegiatan Kelas"}, {"f": "2022-128.jpg", "c": "Kegiatan Kelas", "y": "2022", "k": "Kegiatan Kelas"}, {"f": "2022-129.jpg", "c": "Seragam pelaut ceria", "y": "2022", "k": "Kegiatan Kelas"}, {"f": "2022-130.jpg", "c": "Kegiatan Kelas", "y": "2022", "k": "Kegiatan Kelas"}, {"f": "2024-131.jpg", "c": "Panggung Akhirussanah", "y": "2024", "k": "Akhirussanah"}, {"f": "2024-132.jpg", "c": "Didampingi guru saat tampil", "y": "2024", "k": "Akhirussanah"}, {"f": "2024-133.jpg", "c": "Akhirussanah", "y": "2024", "k": "Akhirussanah"}, {"f": "2024-134.jpg", "c": "Akhirussanah", "y": "2024", "k": "Akhirussanah"}, {"f": "2024-135.jpg", "c": "Orang tua menyaksikan", "y": "2024", "k": "Akhirussanah"}, {"f": "2024-136.jpg", "c": "Akhirussanah", "y": "2024", "k": "Akhirussanah"}, {"f": "2024-137.jpg", "c": "Akhirussanah", "y": "2024", "k": "Akhirussanah"}, {"f": "2024-138.jpg", "c": "Akhirussanah", "y": "2024", "k": "Akhirussanah"}, {"f": "2024-139.jpg", "c": "Berani tampil membawa mikrofon", "y": "2024", "k": "Akhirussanah"}, {"f": "2024-140.jpg", "c": "Akhirussanah", "y": "2024", "k": "Akhirussanah"}, {"f": "2024-141.jpg", "c": "Melangkah ke panggung", "y": "2024", "k": "Akhirussanah"}, {"f": "2024-142.jpg", "c": "Akhirussanah", "y": "2024", "k": "Akhirussanah"}, {"f": "2024-143.jpg", "c": "Menyanyi bersama", "y": "2024", "k": "Akhirussanah"}, {"f": "2024-144.jpg", "c": "Akhirussanah", "y": "2024", "k": "Akhirussanah"}, {"f": "2024-145.jpg", "c": "Tampil bersama teman", "y": "2024", "k": "Akhirussanah"}, {"f": "2024-146.jpg", "c": "Akhirussanah", "y": "2024", "k": "Akhirussanah"}, {"f": "2026-147.jpg", "c": "Belajar lewat kegiatan nyata", "y": "2026", "k": "Kegiatan Harian"}, {"f": "2026-148.jpg", "c": "Panggung Milad PAUD Hebat", "y": "2022", "k": "Milad PAUD Hebat"}, {"f": "2026-149.jpg", "c": "Berenang bersama teman", "y": "2026", "k": "Outing Class"}, {"f": "2026-150.jpg", "c": "Seru-seruan di wahana air", "y": "2026", "k": "Outing Class"}, {"f": "2026-151.jpg", "c": "Bermain di halaman sekolah", "y": "2026", "k": "Kegiatan Harian"}, {"f": "2026-152.jpg", "c": "Belajar di meja kelompok", "y": "2026", "k": "Kegiatan Kelas"}, {"f": "2026-153.jpg", "c": "Praktik memasak sederhana", "y": "2026", "k": "Kegiatan Kelas"}, {"f": "2026-154.jpg", "c": "Ruang kelas yang nyaman", "y": "2026", "k": "Kegiatan Kelas"}, {"f": "2026-155.jpg", "c": "Bermain bersama di luar kelas", "y": "2026", "k": "Kegiatan Harian"}, {"f": "2026-156.jpg", "c": "Karnaval busana profesi", "y": "2026", "k": "Panggung & Perayaan"}, {"f": "2026-157.jpg", "c": "Karnaval bersama satu sekolah", "y": "2026", "k": "Panggung & Perayaan"}, {"f": "2026-158.jpg", "c": "Pawai di depan gedung sekolah", "y": "2026", "k": "Panggung & Perayaan"}, {"f": "2026-159.jpg", "c": "Berkumpul sebelum pawai", "y": "2026", "k": "Panggung & Perayaan"}, {"f": "2026-160.jpg", "c": "Foto bersama saat kunjungan", "y": "2026", "k": "Outing Class"}, {"f": "2026-161.jpg", "c": "Bermain peran bersama teman", "y": "2026", "k": "Kegiatan Harian"}, {"f": "2025-162.jpg", "c": "Bermain dan belajar bersama teman", "y": "2025", "k": "Kegiatan Kelas"}, {"f": "2025-163.jpg", "c": "Makan bersama di kelas", "y": "2025", "k": "Kegiatan Harian"}, {"f": "2025-164.jpg", "c": "Kegiatan Ramadhan Hebat", "y": "2025", "k": "Panggung & Perayaan"}, {"f": "2025-165.jpg", "c": "Foto bersama seluruh kelas", "y": "2025", "k": "Panggung & Perayaan"}, {"f": "2025-166.jpg", "c": "Kunjungan ke Yogyakarta International Airport", "y": "2025", "k": "Outing Class"}, {"f": "2015-167.jpg", "c": "Jalan sehat bersama bunda guru", "y": "2015", "k": "Kegiatan Harian"}, {"f": "2015-168.jpg", "c": "Berkumpul di halaman sekolah", "y": "2015", "k": "Kegiatan Harian"}, {"f": "2015-169.jpg", "c": "Menyusuri jalan desa bersama bunda", "y": "2015", "k": "Kegiatan Harian"}, {"f": "2015-170.jpg", "c": "Mewarnai bersama di halaman", "y": "2015", "k": "Kegiatan Kelas"}, {"f": "2015-171.jpg", "c": "Belajar mencuci sendiri", "y": "2015", "k": "Kegiatan Harian"}, {"f": "2015-172.jpg", "c": "Kunjungan ke pemadam kebakaran", "y": "2015", "k": "Kunjungan Belajar"}, {"f": "2015-173.jpg", "c": "Mendengarkan penyuluhan di aula", "y": "2015", "k": "Kunjungan Belajar"}, {"f": "2015-174.jpg", "c": "Bermain bersama di ruang kelas", "y": "2015", "k": "Kegiatan Kelas"}, {"f": "2015-175.jpg", "c": "Kunjungan ke kantor pos", "y": "2015", "k": "Kunjungan Belajar"}, {"f": "2015-176.jpg", "c": "Bersiap berkunjung ke radio", "y": "2015", "k": "Kunjungan Belajar"}, {"f": "2015-177.jpg", "c": "Bernyanyi bersama ibu polisi", "y": "2015", "k": "Kunjungan Belajar"}, {"f": "2015-178.jpg", "c": "Mengenal kendaraan besar di terminal", "y": "2015", "k": "Kunjungan Belajar"}, {"f": "2015-179.jpg", "c": "Bermain di ruang bermain", "y": "2015", "k": "Kegiatan Kelas"}, {"f": "2015-180.jpg", "c": "Bunda guru di depan PAUD Hebat", "y": "2015", "k": "Kegiatan Harian"}, {"f": "2014-181.jpg", "c": "Foto bersama Peringatan HUT PAUD Hebat", "y": "2014", "k": "Panggung & Perayaan"}, {"f": "2014-182.jpg", "c": "Pentas Seni Akhirussanah di panggung sekolah", "y": "2014", "k": "Panggung & Perayaan"}, {"f": "2014-183.jpg", "c": "Menampilkan tarian di Pentas Seni Akhirussanah", "y": "2014", "k": "Panggung & Perayaan"}, {"f": "2014-184.jpg", "c": "Tampil menari di Gebyar PAUD Kabupaten Temanggung", "y": "2014", "k": "Panggung & Perayaan"}, {"f": "2014-185.jpg", "c": "Bersiap tampil dengan busana tari", "y": "2014", "k": "Panggung & Perayaan"}, {"f": "2014-186.jpg", "c": "Bermain peran dengan kostum binatang", "y": "2014", "k": "Panggung & Perayaan"}, {"f": "2014-187.jpg", "c": "Membuat bendera kecil di halaman sekolah", "y": "2014", "k": "Kegiatan Harian"}, {"f": "2014-188.jpg", "c": "Bermain air bersama teman", "y": "2014", "k": "Kegiatan Harian"}, {"f": "2014-189.jpg", "c": "Belajar memilah sampah plastik", "y": "2014", "k": "Kegiatan Harian"}, {"f": "2014-190.jpg", "c": "Foto bersama bunda guru di halaman", "y": "2014", "k": "Kegiatan Harian"}, {"f": "2014-191.jpg", "c": "Asyik melukis di atas papan", "y": "2014", "k": "Kegiatan Kelas"}, {"f": "2014-192.jpg", "c": "Bermain media biji-bijian", "y": "2014", "k": "Kegiatan Kelas"}, {"f": "2014-193.jpg", "c": "Berkelompok mengerjakan tugas bersama", "y": "2014", "k": "Kegiatan Kelas"}, {"f": "2014-194.jpg", "c": "Menyusun balok kayu warna-warni", "y": "2014", "k": "Kegiatan Kelas"}, {"f": "2014-195.jpg", "c": "Belajar bersama bunda guru di dalam kelas", "y": "2014", "k": "Kegiatan Kelas"}, {"f": "2013-196.jpg", "c": "Asyik naik perahu karet bersama teman", "y": "2013", "k": "Outing Class & Family Gathering"}, {"f": "2013-197.jpg", "c": "Menangkap ikan di kolam lumpur", "y": "2013", "k": "Outing Class & Family Gathering"}, {"f": "2013-198.jpg", "c": "Meniti jembatan kecil bersama bunda", "y": "2013", "k": "Outing Class & Family Gathering"}, {"f": "2013-199.jpg", "c": "Berani menyeberang di titian tinggi", "y": "2013", "k": "Outing Class & Family Gathering"}, {"f": "2013-200.jpg", "c": "Senang melewati terowongan", "y": "2013", "k": "Outing Class & Family Gathering"}, {"f": "2013-201.jpg", "c": "Berfoto bersama maskot", "y": "2013", "k": "Outing Class & Family Gathering"}, {"f": "2013-202.jpg", "c": "Bermain perosotan di taman", "y": "2013", "k": "Outing Class & Family Gathering"}, {"f": "2013-203.jpg", "c": "Lomba memindahkan karet bersama orang tua", "y": "2013", "k": "Outing Class & Family Gathering"}, {"f": "2013-204.jpg", "c": "Adik kecil ikut meramaikan acara", "y": "2013", "k": "Outing Class & Family Gathering"}, {"f": "2013-205.jpg", "c": "Lomba memindahkan botol", "y": "2013", "k": "Outing Class & Family Gathering"}, {"f": "2013-206.jpg", "c": "Bermain kereta-keretaan beriringan", "y": "2013", "k": "Outing Class & Family Gathering"}, {"f": "2013-207.jpg", "c": "Berbaris rapi bersama bunda guru", "y": "2013", "k": "Outing Class & Family Gathering"}, {"f": "2013-208.jpg", "c": "Berebut memeluk maskot", "y": "2013", "k": "Outing Class & Family Gathering"}, {"f": "2013-209.jpg", "c": "Lomba memecahkan balon", "y": "2013", "k": "Outing Class & Family Gathering"}, {"f": "2013-210.jpg", "c": "Seru-seruan lomba karet dan sedotan", "y": "2013", "k": "Outing Class & Family Gathering"}, {"f": "2015-211.jpg", "c": "Memberi makan sapi di kandang", "y": "2015", "k": "Outing Class ke Peternakan"}, {"f": "2015-212.jpg", "c": "Melihat sapi dari dekat", "y": "2015", "k": "Outing Class ke Peternakan"}, {"f": "2015-213.jpg", "c": "Mendengarkan penjelasan peternak", "y": "2015", "k": "Outing Class ke Peternakan"}, {"f": "2015-214.jpg", "c": "Bergantian memberi rumput", "y": "2015", "k": "Outing Class ke Peternakan"}, {"f": "2015-215.jpg", "c": "Mengamati suasana peternakan", "y": "2015", "k": "Outing Class ke Peternakan"}, {"f": "2015-216.jpg", "c": "Seru-seruan membawa rumput", "y": "2015", "k": "Outing Class ke Peternakan"}, {"f": "2015-217.jpg", "c": "Foto bersama bunda guru di taman", "y": "2015", "k": "Jalan-jalan ke Taman Kali Progo"}, {"f": "2015-218.jpg", "c": "Naik ayunan bersama teman", "y": "2015", "k": "Jalan-jalan ke Taman Kali Progo"}, {"f": "2015-219.jpg", "c": "Bermain di taman bermain", "y": "2015", "k": "Jalan-jalan ke Taman Kali Progo"}, {"f": "2015-220.jpg", "c": "Naik jungkat-jungkit beramai-ramai", "y": "2015", "k": "Jalan-jalan ke Taman Kali Progo"}, {"f": "2015-221.jpg", "c": "Tertawa bersama di permainan taman", "y": "2015", "k": "Jalan-jalan ke Taman Kali Progo"}, {"f": "2015-222.jpg", "c": "Berjalan beriringan bersama bunda", "y": "2015", "k": "Jalan-jalan ke Taman Kali Progo"}, {"f": "2015-223.jpg", "c": "Berkumpul sebelum pulang", "y": "2015", "k": "Jalan-jalan ke Taman Kali Progo"}, {"f": "2015-224.jpg", "c": "Bersiap naik kendaraan", "y": "2015", "k": "Jalan-jalan ke Taman Kali Progo"}, {"f": "2015-225.jpg", "c": "Foto bersama di Taman Kali Progo", "y": "2015", "k": "Jalan-jalan ke Taman Kali Progo"}, {"f": "2023-226.jpg", "c": "Pembiasaan pagi bersama di kelas", "y": "2023", "k": "Kegiatan Kelas"}, {"f": "2023-227.jpg", "c": "Belajar berkelompok dengan media warna", "y": "2023", "k": "Kegiatan Kelas"}, {"f": "2023-228.jpg", "c": "Dibantu bunda guru merapikan seragam", "y": "2023", "k": "Kegiatan Kelas"}, {"f": "2023-229.jpg", "c": "Pentas Seni dan Milad ke-12 PAUD Hebat", "y": "2023", "k": "Acara Sekolah"}, {"f": "2023-230.jpg", "c": "Halal bi Halal keluarga besar PAUD Hebat", "y": "2023", "k": "Acara Sekolah"}, {"f": "2023-231.jpg", "c": "Peringatan Hari Ibu di panggung sekolah", "y": "2023", "k": "Peringatan Hari Ibu"}, {"f": "2023-232.jpg", "c": "Memberi setangkai bunga untuk ibu", "y": "2023", "k": "Peringatan Hari Ibu"}, {"f": "2023-233.jpg", "c": "Menyerahkan hadiah untuk ibu", "y": "2023", "k": "Peringatan Hari Ibu"}, {"f": "2023-234.jpg", "c": "Suasana acara Hari Ibu", "y": "2023", "k": "Peringatan Hari Ibu"}, {"f": "2023-235.jpg", "c": "Bergantian menyampaikan ucapan untuk ibu", "y": "2023", "k": "Peringatan Hari Ibu"}, {"f": "2026-236.jpg", "c": "Foto bersama di Agro Eduwisata Putat", "y": "2026", "k": "Outing Class ke Agro Eduwisata Putat"}, {"f": "2026-237.jpg", "c": "Memberi makan domba", "y": "2026", "k": "Outing Class ke Agro Eduwisata Putat"}, {"f": "2026-238.jpg", "c": "Belajar menanam bibit di kebun", "y": "2026", "k": "Outing Class ke Agro Eduwisata Putat"}, {"f": "2026-239.jpg", "c": "Belajar memanah bersama pemandu", "y": "2026", "k": "Outing Class ke Agro Eduwisata Putat"}, {"f": "2026-240.jpg", "c": "Berani memanjat dinding panjat", "y": "2026", "k": "Outing Class ke Agro Eduwisata Putat"}, {"f": "2026-241.jpg", "c": "Bergantian memberi rumput ke domba", "y": "2026", "k": "Outing Class ke Agro Eduwisata Putat"}, {"f": "2026-242.jpg", "c": "Melihat kandang kelinci dari dekat", "y": "2026", "k": "Outing Class ke Agro Eduwisata Putat"}, {"f": "2026-243.jpg", "c": "Bernyanyi bersama di panggung", "y": "2025", "k": "Pentas Seni Akhirussanah"}, {"f": "2026-244.jpg", "c": "Tampil satu kelas di panggung", "y": "2025", "k": "Pentas Seni Akhirussanah"}, {"f": "2026-245.jpg", "c": "Berkostum tumbuhan sebelum tampil", "y": "2025", "k": "Pentas Seni Akhirussanah"}, {"f": "2026-247.jpg", "c": "Praktik manasik haji di sekolah", "y": "2026", "k": "Manasik Haji & Pembiasaan Islami"}, {"f": "2026-248.jpg", "c": "Berbaris rapi berbusana putih", "y": "2026", "k": "Manasik Haji & Pembiasaan Islami"}, {"f": "2026-250.jpg", "c": "Minum jus bersama di sekolah", "y": "2026", "k": "Kegiatan Harian"}, {"f": "2026-251.jpg", "c": "Makan bersama beralaskan tikar", "y": "2026", "k": "Kegiatan Harian"}, {"f": "2026-252.jpg", "c": "Bangga menunjukkan hasil karya", "y": "2026", "k": "Kegiatan Harian"}, {"f": "2026-253.jpg", "c": "Foto bersama bunda guru di tepi danau", "y": "2026", "k": "Kegiatan Harian"}, {"f": "2025-254.jpg", "c": "Mengenal pahlawan di Monumen Kaliprogo", "y": "2025", "k": "Kunjungan Belajar"}, {"f": "2025-255.jpg", "c": "Berkunjung ke kantor polisi", "y": "2025", "k": "Kunjungan Belajar"}, {"f": "2025-256.jpg", "c": "Melihat mobil pemadam kebakaran dari dekat", "y": "2025", "k": "Kunjungan Belajar"}, {"f": "2025-257.jpg", "c": "Membaca buku di perpustakaan daerah", "y": "2025", "k": "Kunjungan Belajar"}, {"f": "2025-258.jpg", "c": "Memberanikan diri memegang ular", "y": "2025", "k": "Kunjungan Belajar"}, {"f": "2025-259.jpg", "c": "Mendengarkan arahan sebelum bermain", "y": "2025", "k": "Outing Class"}, {"f": "2025-260.jpg", "c": "Seru-seruan bermain bola di kolam lumpur", "y": "2025", "k": "Outing Class"}, {"f": "2025-261.jpg", "c": "Perjalanan menuju lokasi kegiatan", "y": "2025", "k": "Outing Class"}, {"f": "2025-262.jpg", "c": "Praktik melempar jumrah", "y": "2025", "k": "Manasik Haji"}, {"f": "2025-263.jpg", "c": "Makan bergizi bersama di sekolah", "y": "2025", "k": "Kegiatan Harian"}, {"f": "2025-264.jpg", "c": "Masa pengenalan lingkungan sekolah", "y": "2025", "k": "Kegiatan Harian"}, {"f": "2025-265.jpg", "c": "Tampil bersama dengan kostum lucu", "y": "2025", "k": "Panggung & Perayaan"}, {"f": "2026-266.jpg", "c": "Tampil dengan kostum prajurit kecil", "y": "2026", "k": "Pentas Seni Bermain Bahagia Bersama Ibu"}, {"f": "2026-267.jpg", "c": "Foto bersama bunda guru di panggung", "y": "2026", "k": "Pentas Seni Bermain Bahagia Bersama Ibu"}, {"f": "2026-268.jpg", "c": "Bernyanyi dengan percaya diri", "y": "2026", "k": "Pentas Seni Bermain Bahagia Bersama Ibu"}, {"f": "2026-269.jpg", "c": "Berbaris menyanyikan lagu untuk ibu", "y": "2026", "k": "Pentas Seni Bermain Bahagia Bersama Ibu"}, {"f": "2026-270.jpg", "c": "Kebersamaan anak dan bunda guru", "y": "2026", "k": "Pentas Seni Bermain Bahagia Bersama Ibu"}, {"f": "2026-271.jpg", "c": "Penampilan rebana berbusana putih", "y": "2026", "k": "Pentas Seni Bermain Bahagia Bersama Ibu"}, {"f": "2026-272.jpg", "c": "Menari dengan busana adat Jawa", "y": "2026", "k": "Pentas Seni Bermain Bahagia Bersama Ibu"}, {"f": "2026-273.jpg", "c": "Bernyanyi bersama bunda di panggung", "y": "2026", "k": "Pentas Seni Bermain Bahagia Bersama Ibu"}, {"f": "2026-274.jpg", "c": "Trio penyanyi cilik beraksi", "y": "2026", "k": "Pentas Seni Bermain Bahagia Bersama Ibu"}, {"f": "2026-275.jpg", "c": "Foto bersama seluruh keluarga besar sekolah", "y": "2026", "k": "Pentas Seni Bermain Bahagia Bersama Ibu"}, {"f": "2026-276.jpg", "c": "Tari kreasi dengan riasan panggung", "y": "2026", "k": "Pentas Seni Bermain Bahagia Bersama Ibu"}, {"f": "2026-277.jpg", "c": "Gerakan tari yang penuh semangat", "y": "2026", "k": "Pentas Seni Bermain Bahagia Bersama Ibu"}, {"f": "2026-278.jpg", "c": "Seluruh anak tampil di panggung", "y": "2026", "k": "Pentas Seni Bermain Bahagia Bersama Ibu"}, {"f": "2026-279.jpg", "c": "Anak dan ibu berkumpul di panggung", "y": "2026", "k": "Pentas Seni Bermain Bahagia Bersama Ibu"}, {"f": "2026-280.jpg", "c": "Memberi setangkai bunga untuk ibu", "y": "2026", "k": "Pentas Seni Bermain Bahagia Bersama Ibu"}];
+document.querySelectorAll('.chip').forEach(c=>c.addEventListener('click',()=>{
+  document.querySelectorAll('.chip').forEach(x=>x.classList.remove('active'));
+  c.classList.add('active');
+  const y=c.dataset.y;
+  document.querySelectorAll('.yr').forEach(s=>s.classList.toggle('hide', y!=='semua' && s.dataset.y!==y));
+  c.scrollIntoView({inline:'center',block:'nearest',behavior:'smooth'});
+  const fb=document.getElementById('filter');
+  window.scrollTo({top:fb.offsetTop-(window.innerWidth<=820?0:80),behavior:'smooth'});
+}));
+const lb=document.getElementById('lb'),lbImg=lb.querySelector('img'),lbCap=lb.querySelector('.cap');
+let cur=0;
+function show(i){
+  const vis=[...document.querySelectorAll('.yr:not(.hide) figure')];
+  if(!vis.length)return;
+  cur=(i+vis.length)%vis.length;
+  const d=DATA[+vis[cur].dataset.i];
+  lbImg.src='foto-galeri-web/'+d.f; lbCap.innerHTML='<small>'+d.y+' · '+d.k+'</small>'+d.c;
+  lb.classList.add('on');document.body.classList.add('terkunci');
+}
+document.addEventListener('click',e=>{
+  const f=e.target.closest('figure');
+  if(f){const vis=[...document.querySelectorAll('.yr:not(.hide) figure')];show(vis.indexOf(f));}
+});
+function tutup(){lb.classList.remove('on');document.body.classList.remove('terkunci');}
+lb.querySelector('.x').addEventListener('click',tutup);
+let tx=0,ty=0;
+lb.addEventListener('touchstart',e=>{tx=e.changedTouches[0].clientX;ty=e.changedTouches[0].clientY;},{passive:true});
+lb.addEventListener('touchend',e=>{
+  const dx=e.changedTouches[0].clientX-tx, dy=e.changedTouches[0].clientY-ty;
+  if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)) show(dx<0?cur+1:cur-1);
+},{passive:true});
+const atas=document.getElementById('keAtas');
+atas.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+window.addEventListener('scroll',()=>atas.classList.toggle('on',window.scrollY>700),{passive:true});
+lb.querySelector('.next').addEventListener('click',e=>{e.stopPropagation();show(cur+1)});
+lb.querySelector('.prev').addEventListener('click',e=>{e.stopPropagation();show(cur-1)});
+lb.addEventListener('click',e=>{if(e.target===lb||e.target===lbImg.parentElement)tutup()});
+document.addEventListener('keydown',e=>{
+  if(!lb.classList.contains('on'))return;
+  if(e.key==='Escape')tutup();
+  if(e.key==='ArrowRight')show(cur+1);
+  if(e.key==='ArrowLeft')show(cur-1);
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pendaftaran - PAUD Terpadu TPA Hebat</title>
+<link rel="icon" type="image/png" href="foto/logo.png">
+<link rel="apple-touch-icon" href="foto/logo.png">
+
+<meta name="description" content="Galeri kegiatan PAUD Terpadu TPA Hebat Jampiroso Temanggung dari tahun 2011 sampai 2026: kegiatan kelas, outing class, kunjungan, dan akhirussanah.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+:root{--cream:#FFFFFF;--cream-soft:#FFF7E8;--sage:#17856C;--sage-dark:#0C4A3F;--sage-soft:#DCF1E8;
+--terracotta:#F4761B;--terracotta-dark:#D15A05;--terracotta-pale:#FFE2B8;--ink:#243029;--ink-soft:#5E6D64;
+--shadow:0 20px 48px -22px rgba(12,74,63,.26);--shadow-sm:0 10px 26px -14px rgba(12,74,63,.2);}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Nunito',sans-serif;color:var(--ink);background:var(--cream);}
+h1,h2,h3,.brand-text .name,.chip{font-family:'Baloo 2',sans-serif;font-weight:600;margin:0;}
+a{text-decoration:none;color:inherit}
+img{max-width:100%;display:block}
+.container{max-width:1180px;margin:0 auto;padding:0 24px;}
+#navbar{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.95);backdrop-filter:blur(10px);border-bottom:1px solid rgba(12,74,63,.1);}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;padding:14px 24px;max-width:1180px;margin:0 auto;gap:14px;}
+.brand{display:flex;align-items:center;gap:12px;}
+.brand .logo-dot{width:46px;height:46px;display:flex;align-items:center;justify-content:center;flex-shrink:0;}.brand .logo-dot img{width:100%;height:100%;object-fit:contain;display:block;}
+.brand-text{display:flex;flex-direction:column;line-height:1.1;}
+.brand-text .name{font-size:1.1rem;color:var(--sage-dark);}
+.brand-text .sub{font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;color:var(--terracotta-dark);font-weight:700;}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:11px 22px;border-radius:999px;font-weight:700;font-size:.9rem;font-family:'Baloo 2';background:var(--sage-dark);color:#fff;box-shadow:0 14px 28px -12px rgba(12,74,63,.45);white-space:nowrap;}
+.btn:hover{background:#0C4A3F;}
+.hero{background:var(--cream-soft);padding:54px 0 44px;text-align:center;}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:.72rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--terracotta-dark);}
+.eyebrow::before{content:'';width:26px;height:1px;background:var(--terracotta);}
+.hero h1{font-size:clamp(1.9rem,4vw,2.9rem);color:var(--sage-dark);margin:16px 0 10px;}
+.hero p{color:var(--ink-soft);max-width:620px;margin:0 auto;line-height:1.7;}
+#filter{position:sticky;top:72px;z-index:90;background:rgba(255,248,238,.96);backdrop-filter:blur(8px);padding:14px 0;border-bottom:1px solid rgba(36,31,25,.07);}
+
+.hero h1{position:relative;padding-bottom:20px;}
+.hero h1::after{content:'';position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:96px;height:16px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='16' viewBox='0 0 96 16'%3E%3Cpath d='M3 8c6-8 12 8 18 0s12-8 18 0 12 8 18 0 12-8 18 0 12 8 18 0' fill='none' stroke='%23F4761B' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat center/contain;}
+.chips{display:flex;gap:9px;flex-wrap:wrap;justify-content:center;}
+.chip{border:1.5px solid rgba(12,74,63,.25);background:#fff;color:var(--sage-dark);font-size:.92rem;padding:8px 18px;border-radius:999px;cursor:pointer;transition:.2s;}
+.chip:hover{border-color:var(--terracotta);}
+.chip.active{background:var(--sage-dark);color:#fff;border-color:var(--sage-dark);}
+.yr{padding:42px 0 10px;}
+.yr-head{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;border-bottom:2px solid var(--cream-soft);padding-bottom:12px;margin-bottom:8px;}
+.yr-head h2{font-size:2rem;color:var(--sage-dark);}
+.yr-head span{font-size:.84rem;color:var(--ink-soft);}
+.keg{margin:26px 0 14px;font-size:1.08rem;color:var(--terracotta-dark);display:flex;align-items:center;gap:9px;}
+.keg i{font-size:.92rem;opacity:.8}
+.grid{columns:4;column-gap:14px;}
+@media(max-width:1000px){.grid{columns:3}}
+figure{break-inside:avoid;margin:0 0 14px;border-radius:16px;overflow:hidden;position:relative;cursor:zoom-in;box-shadow:var(--shadow-sm);background:#fff;}
+figure img{width:100%;transition:transform .45s ease;}
+figure:hover img{transform:scale(1.05);}
+figcaption{position:absolute;left:0;right:0;bottom:0;padding:30px 14px 11px;color:#fff;font-size:.82rem;font-weight:600;
+background:linear-gradient(transparent,rgba(22,58,117,.88));opacity:0;transition:opacity .25s;}
+figure:hover figcaption{opacity:1;}
+@media(hover:none){figcaption{opacity:1}}
+.hide{display:none}
+#lb{position:fixed;inset:0;background:rgba(22,33,52,.94);z-index:200;display:none;align-items:center;justify-content:center;flex-direction:column;padding:20px;}
+#lb.on{display:flex}
+#lb img{max-width:92vw;max-height:78vh;border-radius:12px;}
+#lb .cap{color:#fff;margin-top:14px;text-align:center;font-weight:600;}
+#lb .cap small{display:block;color:var(--terracotta-pale);font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:.68rem;margin-bottom:5px;}
+#lb .x{position:absolute;top:16px;right:22px;color:#fff;font-size:2rem;cursor:pointer;line-height:1;}
+#lb .arw{position:absolute;top:50%;transform:translateY(-50%);width:50px;height:50px;border-radius:50%;background:rgba(255,255,255,.14);color:#fff;display:flex;align-items:center;justify-content:center;cursor:pointer;border:none;font-size:1.1rem;}
+#lb .arw:hover{background:var(--terracotta);}
+#lb .prev{left:18px}#lb .next{right:18px}
+footer{background:#0C4A3F;color:rgba(255,255,255,.78);padding:40px 0 26px;text-align:center;font-size:.86rem;margin-top:40px;}
+footer b{color:#fff;font-family:'Baloo 2';}
+footer a{color:var(--terracotta-pale);font-weight:700;}
+.wa-float{position:fixed;bottom:22px;right:22px;z-index:150;width:58px;height:58px;border-radius:50%;background:#17604A;color:#fff;display:flex;align-items:center;justify-content:center;font-size:1.6rem;box-shadow:0 14px 32px -10px rgba(31,122,92,.7);}
+#keAtas{position:fixed;bottom:90px;right:22px;z-index:150;width:46px;height:46px;border-radius:50%;border:none;background:#fff;color:var(--sage-dark);box-shadow:0 12px 26px -12px rgba(12,74,63,.5);display:none;align-items:center;justify-content:center;font-size:1rem;cursor:pointer;}
+#keAtas.on{display:flex;}
+body.terkunci{overflow:hidden;}
+
+/* ===== tampilan untuk layar kecil ===== */
+@media(max-width:820px){
+  .container{padding:0 16px;}
+  #navbar{position:static;}
+  .nav-inner{padding:10px 16px;gap:10px;}
+  .brand .logo-dot{width:38px;height:38px;}
+  .brand-text .name{font-size:.95rem;}
+  .brand-text .sub{display:none;}
+  .nav-inner .btn{padding:9px 16px;font-size:.82rem;}
+  .hero{padding:30px 0 24px;}
+  .hero h1{font-size:1.6rem;margin:10px 0 6px;padding-bottom:16px;}
+  .hero h1::after{width:72px;height:12px;}
+  .hero p{font-size:.9rem;line-height:1.6;}
+  #filter{top:0;padding:10px 0;}
+  #filter .container{padding:0;}
+  .chips{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;gap:7px;padding:2px 16px;scroll-snap-type:x proximity;-ms-overflow-style:none;scrollbar-width:none;}
+  .chips::-webkit-scrollbar{display:none;}
+  .chip{flex:0 0 auto;font-size:.85rem;padding:7px 14px;scroll-snap-align:center;}
+  .yr{padding:26px 0 4px;}
+  .yr-head{gap:8px;padding-bottom:9px;}
+  .yr-head h2{font-size:1.5rem;}
+  .yr-head span{font-size:.76rem;}
+  .keg{margin:18px 0 10px;font-size:.95rem;}
+  .grid{columns:2;column-gap:10px;}
+  figure{margin:0 0 10px;border-radius:13px;}
+  figcaption{padding:22px 9px 8px;font-size:.7rem;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;}
+  footer{margin-top:26px;padding:30px 0 22px;}
+  #lb{padding:12px;}
+  #lb img{max-width:96vw;max-height:66vh;}
+  #lb .cap{font-size:.85rem;margin-top:10px;padding:0 10px;}
+  #lb .x{top:10px;right:12px;width:42px;height:42px;display:flex;align-items:center;justify-content:center;border-radius:50%;background:rgba(255,255,255,.15);font-size:1.5rem;}
+  #lb .arw{top:auto;bottom:18px;transform:none;width:52px;height:52px;background:rgba(255,255,255,.2);}
+  #lb .prev{left:calc(50% - 72px);}
+  #lb .next{right:calc(50% - 72px);}
+}
+@media(max-width:380px){.grid{columns:1;}}
+</style>
+<style>
+.hero .eyebrow{justify-content:center;}
+.isi{padding:46px 0 60px;}
+.quiz-box{max-width:660px;margin:0 auto;background:#fff;border-radius:32px;box-shadow:var(--shadow);padding:42px 38px;text-align:center;border:1px solid #F0E6D6;}
+.quiz-step{display:none;}
+.quiz-step.active{display:block;}
+.langkah{font-size:.72rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--terracotta-dark);margin-bottom:8px;}
+.quiz-box h3{font-size:1.45rem;color:var(--sage-dark);}
+.quiz-options{display:grid;gap:12px;margin-top:24px;}
+.quiz-opt{display:flex;flex-direction:column;align-items:center;gap:3px;background:var(--cream-soft);border:1.5px solid #F0E6D6;color:var(--sage-dark);font-family:'Nunito',sans-serif;padding:18px 20px;border-radius:18px;cursor:pointer;transition:all .2s ease;width:100%;}
+.quiz-opt i{font-size:1.3rem;color:var(--terracotta-dark);margin-bottom:4px;}
+.quiz-opt b{font-family:'Baloo 2';font-weight:600;font-size:1.12rem;}
+.quiz-opt small{font-size:.8rem;color:var(--ink-soft);}
+.quiz-opt:hover{border-color:var(--terracotta);background:#FFF1DC;transform:translateY(-3px);}
+.quiz-progress{display:flex;gap:6px;justify-content:center;margin-bottom:22px;}
+.quiz-progress span{width:34px;height:5px;border-radius:999px;background:#F3E8D4;transition:background .3s ease;}
+.quiz-progress span.done{background:var(--terracotta);}
+.ceklis{width:62px;height:62px;margin:0 auto 14px;border-radius:50%;background:var(--sage-soft);color:var(--sage);display:flex;align-items:center;justify-content:center;font-size:1.5rem;}
+.quiz-result .badge{display:inline-block;background:var(--sage-dark);color:#fff;padding:9px 22px;border-radius:999px;font-weight:700;font-size:.95rem;margin:14px 0 16px 0;font-family:'Baloo 2';}
+.quiz-result p{color:var(--ink-soft);line-height:1.7;margin:0 auto 18px;max-width:430px;}
+.ringkas{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-bottom:24px;}
+.ringkas span{background:var(--cream-soft);border:1px solid #F0E6D6;border-radius:999px;padding:8px 16px;font-size:.84rem;font-weight:700;color:var(--sage-dark);}
+.biaya{text-align:left;background:var(--cream-soft);border:1px solid #F0E6D6;border-radius:22px;padding:22px 24px;margin:4px 0 24px;}
+.biaya h4{font-family:'Baloo 2';font-weight:600;font-size:1.02rem;color:var(--sage-dark);margin:0 0 14px;display:flex;align-items:center;gap:9px;}
+.biaya h4 i{color:var(--terracotta-dark);font-size:.92rem;}
+.b-row{display:flex;justify-content:space-between;align-items:baseline;gap:14px;padding:11px 0;border-bottom:1px dashed #E8DAC2;}
+.b-row:last-of-type{border-bottom:none;}
+.b-row span{font-size:.9rem;color:var(--ink-soft);}
+.b-row span small{display:block;font-size:.76rem;color:#9AA79F;margin-top:2px;}
+.b-row b{font-family:'Baloo 2';font-weight:600;font-size:1.02rem;color:var(--sage-dark);white-space:nowrap;}
+.b-row.utama{background:#fff;border:1.5px solid var(--terracotta);border-radius:16px;padding:14px 16px;margin-top:12px;border-bottom:1.5px solid var(--terracotta);}
+.b-row.utama b{color:var(--terracotta-dark);font-size:1.22rem;}
+.pilihan-wrap{display:none;background:#fff;border:1.5px dashed #D9C7A6;border-radius:16px;padding:14px 16px 10px;margin-top:12px;}
+.pilihan-wrap.ada{display:block;}
+.pilihan-judul{font-size:.84rem;color:var(--ink-soft);margin-bottom:4px;}
+.b-row.pilihan{padding:8px 0;border-bottom:1px dashed #EFE2CC;}
+.b-row.pilihan:last-child{border-bottom:none;}
+.b-row.pilihan b{color:var(--ink-soft);font-size:.98rem;}
+.b-tag{display:inline-block;background:var(--sage-soft);color:var(--sage-dark);font-size:.66rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:3px 9px;border-radius:999px;margin-right:7px;vertical-align:middle;}
+.b-note{font-size:.8rem;color:var(--ink-soft);line-height:1.65;margin:14px 0 0;}
+.b-rinci{margin:-2px 0 10px;}
+.b-rinci summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:7px;font-size:.8rem;font-weight:700;color:var(--sage);padding:5px 0;}
+.b-rinci summary::-webkit-details-marker{display:none;}
+.b-rinci summary i{font-size:.72rem;transition:transform .2s;}
+.b-rinci[open] summary i{transform:rotate(90deg);}
+.b-rinci ul{margin:4px 0 0;padding:12px 16px 12px 30px;background:#fff;border:1px dashed var(--terracotta-pale);border-radius:14px;}
+.b-rinci li{font-size:.82rem;color:var(--ink-soft);line-height:1.7;}
+.quiz-restart{margin-top:20px;font-size:.86rem;color:var(--ink-soft);text-decoration:underline;cursor:pointer;display:block;}
+.catatan{text-align:center;max-width:620px;margin:26px auto 0;font-size:.86rem;color:var(--ink-soft);line-height:1.7;}
+@media(max-width:820px){
+  .isi{padding:28px 0 40px;}
+  .quiz-box{padding:28px 20px;border-radius:26px;}
+  .quiz-box h3{font-size:1.2rem;}
+  .quiz-opt{padding:15px 16px;}
+  .catatan{font-size:.82rem;}
+}
+
+.form-step{text-align:left;}
+.form-step .langkah{text-align:center;}
+.form-step h3{text-align:center;margin-bottom:6px;}
+.form-sub{text-align:center;font-size:.88rem;color:var(--ink-soft);margin:0 0 26px;}
+.f-grup{margin-bottom:26px;}
+.f-bayar{background:var(--sage-soft);border:1px solid rgba(23,133,108,.25);border-radius:16px;padding:14px 16px;margin:0 0 14px;}
+.f-bayar b{display:block;font-size:.88rem;color:var(--sage-dark);margin-bottom:6px;}
+.f-bayar .rek{font-size:1.02rem;font-weight:800;color:var(--ink);letter-spacing:.04em;}
+.f-bayar small{display:block;font-size:.8rem;color:var(--ink-soft);line-height:1.6;margin-top:5px;}
+.f-grup > h4{font-family:'Baloo 2';font-weight:600;font-size:1.02rem;color:var(--sage-dark);margin:0 0 14px;padding-bottom:9px;border-bottom:2px solid var(--cream-soft);display:flex;align-items:center;gap:9px;}
+.f-grup > h4 i{color:var(--terracotta-dark);font-size:.9rem;}
+.f-baris{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+.f-baris.satu{grid-template-columns:1fr;}
+@media(max-width:640px){.f-baris{grid-template-columns:1fr;}}
+.f-isi{display:flex;flex-direction:column;gap:6px;margin-bottom:14px;}
+.f-isi label{font-size:.84rem;font-weight:700;color:var(--ink);}
+.f-isi label i{color:var(--terracotta);font-style:normal;}
+.f-isi input,.f-isi select,.f-isi textarea{font-family:'Nunito',sans-serif;font-size:.95rem;color:var(--ink);background:#fff;border:1.5px solid #E6D9C2;border-radius:13px;padding:12px 14px;width:100%;transition:border-color .2s ease,box-shadow .2s ease;}
+.f-isi textarea{min-height:84px;resize:vertical;}
+.f-isi input:focus,.f-isi select:focus,.f-isi textarea:focus{outline:none;border-color:var(--terracotta);box-shadow:0 0 0 3px rgba(244,118,27,.14);}
+.f-isi small{font-size:.76rem;color:var(--ink-soft);}
+.f-isi.salah input,.f-isi.salah select,.f-isi.salah textarea{border-color:#D94A3D;background:#FFF6F5;}
+.f-berkas{border:1.5px dashed #D9C7A6;border-radius:14px;padding:14px;background:#fff;}
+.f-berkas input[type=file]{border:none;padding:0;font-size:.86rem;}
+.f-berkas .nama-file{font-size:.8rem;color:var(--sage);font-weight:700;margin-top:6px;display:none;}
+.f-berkas .nama-file.ada{display:block;}
+.f-kirim{display:flex;flex-direction:column;align-items:center;gap:12px;margin-top:8px;}
+.f-kirim .btn{width:100%;justify-content:center;padding:15px 24px;font-size:.98rem;}
+.f-pesan{display:none;text-align:center;font-size:.88rem;border-radius:13px;padding:12px 14px;margin-bottom:14px;}
+.f-pesan.ada{display:block;}
+.f-pesan.gagal{background:#FFF1EF;color:#B5392C;border:1px solid #F3C9C3;}
+.f-pesan.proses{background:var(--sage-soft);color:var(--sage-dark);border:1px solid #C2E3D6;}
+.f-wajib-ket{font-size:.8rem;color:var(--ink-soft);text-align:center;margin:0 0 20px;}
+.sukses-ikon{width:72px;height:72px;margin:0 auto 16px;border-radius:50%;background:var(--sage-soft);color:var(--sage);display:flex;align-items:center;justify-content:center;font-size:1.8rem;}
+.tautan-hasil{display:grid;gap:10px;margin:20px 0 24px;}
+.tautan-hasil a{display:flex;align-items:center;gap:11px;background:var(--cream-soft);border:1px solid #F0E6D6;border-radius:14px;padding:13px 16px;font-weight:700;font-size:.9rem;color:var(--sage-dark);text-align:left;}
+.tautan-hasil a:hover{border-color:var(--terracotta);}
+.tautan-hasil a i{color:var(--terracotta-dark);}
+@media(max-width:820px){
+  .quiz-box{padding:24px 16px;}
+  .f-grup > h4{font-size:.95rem;}
+}
+</style>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js" defer></script>
+</head>
+<body>
+
+<nav id="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="brand">
+      <span class="logo-dot"><img src="foto/logo.png" alt="Logo PAUD Terpadu TPA Hebat"></span>
+      <span class="brand-text"><span class="name">PAUD Terpadu TPA Hebat</span><span class="sub">Est. 2011 · Jampiroso Temanggung</span></span>
+    </a>
+    <a href="index.html" class="btn"><i class="fa-solid fa-arrow-left"></i> Beranda</a>
+  </div>
+</nav>
+
+<section class="hero">
+  <div class="container">
+    <span class="eyebrow">Pendaftaran</span>
+    <h1>Daftarkan Si Kecil di PAUD Hebat</h1>
+    <p>Jawab tiga pertanyaan singkat di bawah ini. Kami tunjukkan program yang paling pas untuk Si Kecil, lengkap dengan perkiraan biayanya.</p>
+  </div>
+</section>
+
+<section class="isi">
+  <div class="container">
+    <div class="quiz-box">
+      <div class="quiz-progress"><span id="qp1" class="done"></span><span id="qp2"></span><span id="qp3"></span></div>
+
+      <div class="quiz-step active" id="qstepA">
+        <div class="langkah">Langkah 1 dari 3</div>
+        <h3>Si Kecil murid baru atau sudah sekolah di sini?</h3>
+        <div class="quiz-options">
+          <button class="quiz-opt" data-status="baru"><i class="fa-solid fa-user-plus"></i><b>Murid baru</b><small>Belum pernah sekolah di PAUD Hebat</small></button>
+          <button class="quiz-opt" data-status="lama"><i class="fa-solid fa-rotate-left"></i><b>Murid lama</b><small>Kembali sekolah tahun ajaran baru</small></button>
+        </div>
+      </div>
+
+      <div class="quiz-step" id="qstep1">
+        <div class="langkah">Langkah 2 dari 3</div>
+        <h3>Berapa usia Si Kecil sekarang?</h3>
+        <div class="quiz-options">
+          <button class="quiz-opt" data-age="0-2 tahun"><i class="fa-solid fa-baby"></i><b>0 – 2 tahun</b><small>Maksimal 8 anak per kelas</small></button>
+          <button class="quiz-opt" data-age="2-4 tahun"><i class="fa-solid fa-shapes"></i><b>2 – 4 tahun</b><small>Maksimal 10 anak per kelas</small></button>
+          <button class="quiz-opt" data-age="4-6 tahun"><i class="fa-solid fa-book-open-reader"></i><b>4 – 6 tahun</b><small>Maksimal 15 anak per kelas</small></button>
+        </div>
+        <div class="quiz-restart" id="qBackA">&larr; Kembali ke pertanyaan sebelumnya</div>
+      </div>
+
+      <div class="quiz-step" id="qstep2">
+        <div class="langkah">Langkah 3 dari 3</div>
+        <h3>Si Kecil dijemput jam berapa?</h3>
+        <div class="quiz-options">
+          <button class="quiz-opt" data-need="Reguler"><i class="fa-solid fa-sun"></i><b>Siang</b><small>Sekitar jam 12.00</small></button>
+          <button class="quiz-opt" data-need="Full Day"><i class="fa-solid fa-mug-saucer"></i><b>Sore</b><small>Sekitar jam 16.00</small></button>
+        </div>
+        <div class="quiz-restart" id="qBack">&larr; Kembali ke pertanyaan sebelumnya</div>
+      </div>
+
+      <div class="quiz-step" id="qstep3">
+        <div class="quiz-result">
+          <div class="ceklis"><i class="fa-solid fa-check"></i></div>
+          <h3>Program yang paling pas</h3>
+          <div class="badge" id="qResultProg">Program</div>
+          <p id="qResultText">Keterangan rekomendasi.</p>
+          <div class="ringkas" id="qRingkas"></div>
+          <div class="biaya">
+            <h4><i class="fa-solid fa-receipt"></i> Perkiraan biaya</h4>
+            <div class="b-row" id="bDaftar"><span>Uang pendaftaran<small>Dibayar sekali saat mendaftar</small></span><b>Rp 100.000</b></div>
+            <div class="b-row"><span id="bAwalKet">Pembayaran awal tahun pembelajaran<small>Sudah dipotong subsidi BOP Rp 610.000</small></span><b id="bAwal">Rp 4.000.000</b></div>
+            <details class="b-rinci" id="bRinci">
+              <summary><i class="fa-solid fa-chevron-right"></i> Dipakai untuk apa saja?</summary>
+              <ul id="bRinciIsi">
+                <li>Pengembangan sekolah dan perawatan gedung</li>
+                <li>Perlengkapan dan alat belajar anak</li>
+                <li>Kegiatan belajar, bermain, dan jalan-jalan singkat</li>
+              </ul>
+            </details>
+            <div class="b-row utama"><span>Iuran bulanan<small id="bKet">Program</small></span><b id="bBulanan">Rp 0</b></div>
+            <div class="pilihan-wrap" id="bEkstra">
+              <div class="pilihan-judul"><span class="b-tag">Opsional</span> Kelas ekstra, hanya bila anak ikut</div>
+              <div class="b-row pilihan"><span>Kelas Bahasa Inggris</span><b>Rp 50.000 / bulan</b></div>
+              <div class="b-row pilihan"><span>Kelas Komputer</span><b>Rp 50.000 / bulan</b></div>
+            </div>
+            <p class="b-note" id="bNote"></p>
+          </div>
+          <button type="button" id="qKeForm" class="btn btn-primary"><i class="fa-solid fa-pen-to-square"></i> Lanjut Isi Formulir Pendaftaran</button>
+          <div class="quiz-restart" id="qRestart">Ulangi pertanyaan</div>
+        </div>
+      </div>
+      <div class="quiz-step form-step" id="qstep4">
+        <div class="langkah">Formulir Pendaftaran</div>
+        <h3>Lengkapi data Si Kecil</h3>
+        <p class="form-sub" id="fRingkas"></p>
+        <p class="f-wajib-ket">Isian bertanda <i style="color:var(--terracotta);font-style:normal">*</i> wajib diisi.</p>
+        <div class="f-pesan" id="fPesan"></div>
+        <div class="f-grup" id="gKelas" style="display:none">
+          <h4><i class="fa-solid fa-layer-group"></i> Naik ke Kelas</h4>
+          <div class="f-baris satu"><span class="f-isi" data-nama="kelas" data-wajib="1"><label for="f_kelas">Naik ke kelas apa?<i> *</i></label><select id="f_kelas" name="kelas"><option value="">Pilih</option><option value="Baby Toddler (0 sampai 2,9 tahun)">Baby Toddler (0 sampai 2,9 tahun)</option><option value="Ibrahim (3 sampai 4,9 tahun)">Ibrahim (3 sampai 4,9 tahun)</option><option value="Ishak (4 sampai 4,9 tahun)">Ishak (4 sampai 4,9 tahun)</option><option value="Yakub (5 sampai 5,9 tahun)">Yakub (5 sampai 5,9 tahun)</option><option value="Muhammad (6 sampai 6,9 tahun)">Muhammad (6 sampai 6,9 tahun)</option></select></span></div>
+        </div>
+        <div class="f-grup">
+          <h4><i class="fa-solid fa-child"></i> Data Anak</h4>
+          <div class="f-baris"><span class="f-isi" data-nama="nama_anak" data-wajib="1"><label for="f_nama_anak">Nama lengkap anak<i> *</i></label><input type="text" id="f_nama_anak" name="nama_anak" placeholder=""></span><span class="f-isi" data-nama="panggilan"><label for="f_panggilan">Nama panggilan</label><input type="text" id="f_panggilan" name="panggilan" placeholder=""></span></div>
+          <div class="f-baris"><span class="f-isi" data-nama="jk" data-wajib="1"><label for="f_jk">Jenis kelamin<i> *</i></label><select id="f_jk" name="jk"><option value="">Pilih</option><option value="Perempuan">Perempuan</option><option value="Laki-laki">Laki-laki</option></select></span><span class="f-isi" data-nama="tgl_lahir" data-wajib="1"><label for="f_tgl_lahir">Tanggal lahir<i> *</i></label><input type="date" id="f_tgl_lahir" name="tgl_lahir" placeholder=""></span></div>
+          <div class="f-baris"><span class="f-isi" data-nama="tempat_lahir" data-wajib="1"><label for="f_tempat_lahir">Tempat lahir<i> *</i></label><input type="text" id="f_tempat_lahir" name="tempat_lahir" placeholder=""></span><span class="f-isi" data-nama="agama" data-wajib="1"><label for="f_agama">Agama<i> *</i></label><input type="text" id="f_agama" name="agama" placeholder="cth: Islam"></span></div>
+          <div class="f-baris"><span class="f-isi" data-nama="warga" data-wajib="1"><label for="f_warga">Kewarganegaraan<i> *</i></label><input type="text" id="f_warga" name="warga" placeholder="Indonesia"></span><span class="f-isi" data-nama="anak_ke" data-wajib="1"><label for="f_anak_ke">Anak nomor ke<i> *</i></label><input type="number" id="f_anak_ke" name="anak_ke" placeholder="cth: 2"></span></div>
+          <div class="f-baris"><span class="f-isi" data-nama="saudara_kandung" data-wajib="1"><label for="f_saudara_kandung">Jumlah saudara kandung<i> *</i></label><input type="number" id="f_saudara_kandung" name="saudara_kandung" placeholder="cth: 1"></span><span class="f-isi" data-nama="saudara_tiri"><label for="f_saudara_tiri">Jumlah saudara tiri atau angkat</label><input type="number" id="f_saudara_tiri" name="saudara_tiri" placeholder="kosongkan bila tidak ada"></span></div>
+          <div class="f-baris"><span class="f-isi" data-nama="bahasa" data-wajib="1"><label for="f_bahasa">Bahasa sehari-hari<i> *</i></label><input type="text" id="f_bahasa" name="bahasa" placeholder="cth: Jawa"></span><span class="f-isi" data-nama="berat_tinggi" data-wajib="1"><label for="f_berat_tinggi">Berat dan tinggi badan<i> *</i></label><input type="text" id="f_berat_tinggi" name="berat_tinggi" placeholder="cth: 20 kg / 100 cm"></span></div>
+          <div class="f-baris"><span class="f-isi" data-nama="goldar" data-wajib="1"><label for="f_goldar">Golongan darah<i> *</i></label><input type="text" id="f_goldar" name="goldar" placeholder="cth: O"></span><span class="f-isi" data-nama="penyakit" data-wajib="1"><label for="f_penyakit">Penyakit yang diderita<i> *</i></label><input type="text" id="f_penyakit" name="penyakit" placeholder="tulis: tidak ada, bila sehat"></span></div>
+        </div>
+        <div class="f-grup">
+          <h4><i class="fa-solid fa-house"></i> Alamat Rumah</h4>
+          <div class="f-baris satu"><span class="f-isi" data-nama="alamat" data-wajib="1"><label for="f_alamat">Alamat lengkap<i> *</i></label><textarea id="f_alamat" name="alamat" placeholder="Nama jalan, gang, nomor rumah"></textarea></span></div>
+          <div class="f-baris"><span class="f-isi" data-nama="rtrw" data-wajib="1"><label for="f_rtrw">RT / RW<i> *</i></label><input type="text" id="f_rtrw" name="rtrw" placeholder="cth: 03/05"></span><span class="f-isi" data-nama="kelurahan" data-wajib="1"><label for="f_kelurahan">Kelurahan atau desa<i> *</i></label><input type="text" id="f_kelurahan" name="kelurahan" placeholder=""></span></div>
+          <div class="f-baris"><span class="f-isi" data-nama="kecamatan" data-wajib="1"><label for="f_kecamatan">Kecamatan<i> *</i></label><input type="text" id="f_kecamatan" name="kecamatan" placeholder=""></span><span class="f-isi" data-nama="kota" data-wajib="1"><label for="f_kota">Kota atau kabupaten<i> *</i></label><input type="text" id="f_kota" name="kota" placeholder=""></span></div>
+          <div class="f-baris"><span class="f-isi" data-nama="provinsi" data-wajib="1"><label for="f_provinsi">Provinsi<i> *</i></label><input type="text" id="f_provinsi" name="provinsi" placeholder=""></span><span class="f-isi" data-nama="kodepos" data-wajib="1"><label for="f_kodepos">Kode pos<i> *</i></label><input type="text" id="f_kodepos" name="kodepos" placeholder="cth: 56216"></span></div>
+        </div>
+        <div class="f-grup">
+          <h4><i class="fa-solid fa-people-roof"></i> Data Orang Tua</h4>
+          <div class="f-baris"><span class="f-isi" data-nama="nama_ayah" data-wajib="1"><label for="f_nama_ayah">Nama ayah<i> *</i></label><input type="text" id="f_nama_ayah" name="nama_ayah" placeholder=""></span><span class="f-isi" data-nama="nama_ibu" data-wajib="1"><label for="f_nama_ibu">Nama ibu<i> *</i></label><input type="text" id="f_nama_ibu" name="nama_ibu" placeholder=""></span></div>
+          <div class="f-baris"><span class="f-isi" data-nama="kerja_ayah" data-wajib="1"><label for="f_kerja_ayah">Pekerjaan ayah<i> *</i></label><input type="text" id="f_kerja_ayah" name="kerja_ayah" placeholder=""></span><span class="f-isi" data-nama="kerja_ibu" data-wajib="1"><label for="f_kerja_ibu">Pekerjaan ibu<i> *</i></label><input type="text" id="f_kerja_ibu" name="kerja_ibu" placeholder=""></span></div>
+          <div class="f-baris"><span class="f-isi" data-nama="didik_ayah" data-wajib="1"><label for="f_didik_ayah">Pendidikan tertinggi ayah<i> *</i></label><select id="f_didik_ayah" name="didik_ayah"><option value="">Pilih</option><option value="Tidak Sekolah">Tidak Sekolah</option><option value="SD/MI">SD/MI</option><option value="SMP/MTs">SMP/MTs</option><option value="SMA/MA/SMK">SMA/MA/SMK</option><option value="D1/D2/D3">D1/D2/D3</option><option value="S1">S1</option><option value="S2">S2</option><option value="S3">S3</option></select></span><span class="f-isi" data-nama="didik_ibu" data-wajib="1"><label for="f_didik_ibu">Pendidikan tertinggi ibu<i> *</i></label><select id="f_didik_ibu" name="didik_ibu"><option value="">Pilih</option><option value="Tidak Sekolah">Tidak Sekolah</option><option value="SD/MI">SD/MI</option><option value="SMP/MTs">SMP/MTs</option><option value="SMA/MA/SMK">SMA/MA/SMK</option><option value="D1/D2/D3">D1/D2/D3</option><option value="S1">S1</option><option value="S2">S2</option><option value="S3">S3</option></select></span></div>
+          <div class="f-baris satu"><span class="f-isi" data-nama="wa" data-wajib="1"><label for="f_wa">Nomor WhatsApp aktif<i> *</i></label><input type="tel" id="f_wa" name="wa" placeholder="cth: 0823 2585 5007"><small>Nomor ini yang akan dihubungi admin</small></span></div>
+        </div>
+        <div class="f-grup">
+          <h4><i class="fa-solid fa-user-shield"></i> Data Wali <span style="font-weight:400;font-size:.82rem;color:var(--ink-soft)">(isi bila ada)</span></h4>
+          <div class="f-baris"><span class="f-isi" data-nama="nama_wali"><label for="f_nama_wali">Nama wali</label><input type="text" id="f_nama_wali" name="nama_wali" placeholder=""></span><span class="f-isi" data-nama="hub_wali"><label for="f_hub_wali">Hubungan dengan anak</label><input type="text" id="f_hub_wali" name="hub_wali" placeholder="cth: Nenek"></span></div>
+          <div class="f-baris"><span class="f-isi" data-nama="kerja_wali"><label for="f_kerja_wali">Pekerjaan wali</label><input type="text" id="f_kerja_wali" name="kerja_wali" placeholder=""></span><span class="f-isi" data-nama="didik_wali"><label for="f_didik_wali">Pendidikan tertinggi wali</label><select id="f_didik_wali" name="didik_wali"><option value="">Pilih</option><option value="Tidak Sekolah">Tidak Sekolah</option><option value="SD/MI">SD/MI</option><option value="SMP/MTs">SMP/MTs</option><option value="SMA/MA/SMK">SMA/MA/SMK</option><option value="D1/D2/D3">D1/D2/D3</option><option value="S1">S1</option><option value="S2">S2</option><option value="S3">S3</option></select></span></div>
+        </div>
+        <div class="f-grup">
+          <h4><i class="fa-solid fa-paperclip"></i> Dokumen</h4>
+          <p class="form-sub" style="margin:-6px 0 16px;text-align:left">Foto atau PDF. Keempatnya akan digabung otomatis jadi satu berkas PDF.</p>
+          <div class="f-baris"><span class="f-isi" data-nama="akte" data-wajib="1"><label for="f_akte">Akte kelahiran anak<i> *</i></label><span class="f-berkas"><input type="file" id="f_akte" name="akte" accept="image/*,application/pdf"><span class="nama-file"></span></span></span><span class="f-isi" data-nama="kk" data-wajib="1"><label for="f_kk">Kartu keluarga<i> *</i></label><span class="f-berkas"><input type="file" id="f_kk" name="kk" accept="image/*,application/pdf"><span class="nama-file"></span></span></span></div>
+          <div class="f-baris"><span class="f-isi" data-nama="kia"><label for="f_kia">Kartu Identitas Anak (KIA)</label><span class="f-berkas"><input type="file" id="f_kia" name="kia" accept="image/*,application/pdf"><span class="nama-file"></span></span><small>Boleh dikosongkan</small></span><span class="f-isi" data-nama="pasfoto" data-wajib="1"><label for="f_pasfoto">Pas foto anak 3x4<i> *</i></label><span class="f-berkas"><input type="file" id="f_pasfoto" name="pasfoto" accept="image/*,application/pdf"><span class="nama-file"></span></span></span></div>
+          <div class="f-bayar" id="gBayar"><b><i class="fa-solid fa-building-columns"></i> Cara bayar uang pendaftaran Rp 100.000</b><span class="rek">BRI 0102 0101 7487 538</span><small>Atas nama DESNAINI. Setelah transfer, foto buktinya dan unggah di bawah ini.</small></div>
+          <div class="f-baris" id="gBukti"><span class="f-isi" data-nama="bukti" data-wajib="1"><label for="f_bukti">Foto bukti pembayaran pendaftaran Rp 100.000<i> *</i></label><span class="f-berkas"><input type="file" id="f_bukti" name="bukti" accept="image/*,application/pdf"><span class="nama-file"></span></span><small>Foto struk atau tangkapan layar transfer</small></span></div>
+        </div>
+        <div class="f-grup">
+          <h4><i class="fa-solid fa-comment-dots"></i> Satu Pertanyaan Terakhir</h4>
+          <div class="f-baris satu"><span class="f-isi" data-nama="alasan" data-wajib="1"><label for="f_alasan">Kenapa memilih PAUD Terpadu Hebat?<i> *</i></label><textarea id="f_alasan" name="alasan" placeholder="Ceritakan singkat saja"></textarea></span></div>
+        </div>
+        <div class="f-kirim">
+          <button type="button" class="btn btn-primary" id="fKirim"><i class="fa-solid fa-paper-plane"></i> Kirim Pendaftaran</button>
+          <div class="quiz-restart" id="qBackHasil">&larr; Kembali ke rincian biaya</div>
+        </div>
+      </div>
+      <div class="quiz-step" id="qstep5">
+        <div class="quiz-result">
+          <div class="sukses-ikon"><i class="fa-solid fa-circle-check"></i></div>
+          <h3>Pendaftaran terkirim</h3>
+          <p>Data Si Kecil sudah kami terima. Berkasnya tersimpan dengan rapi. Langkah terakhir, kirim pesan ke admin supaya pendaftaran segera diproses.</p>
+          <div class="tautan-hasil">
+            <a href="#" id="lDoc" target="_blank"><i class="fa-solid fa-file-lines"></i> Lihat formulir pendaftaran Si Kecil</a>
+            <a href="#" id="lPdf" target="_blank"><i class="fa-solid fa-file-pdf"></i> Lihat berkas dokumen (PDF)</a>
+          </div>
+          <a href="#" id="lWa" target="_blank" class="btn btn-wa"><i class="fa-brands fa-whatsapp"></i> Kirim ke Admin lewat WhatsApp</a>
+        </div>
+      </div>
+    </div>
+    <p class="catatan">Masuk Senin sampai Jumat. Libur Sabtu, Minggu, dan hari libur nasional. Jumlah anak per kelas sengaja dibatasi supaya setiap anak mendapat perhatian penuh dari guru.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <b>PAUD Terpadu TPA Hebat</b> · Gg. Djuwandi No. 353, Jampiroso, Temanggung · 0823-2585-5007<br>
+    Tumbuh Bahagia, Jadi Anak Hebat · Rumah Kedua Si Kecil di Temanggung<br>
+    <a href="https://whatsapp.com/channel/0029Vb28LRaBadmYBQWqHg0F" target="_blank">Ikuti Saluran WhatsApp TPA Hebat →</a>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/6282325855007?text=Assalamu%27alaikum%2C%20saya%20ingin%20bertanya%20tentang%20PAUD%20Terpadu%20TPA%20Hebat" target="_blank" title="Chat Admin"><i class="fa-brands fa-whatsapp"></i></a>
+
+<script>
+(function(){
+  var status='',age='',need='',waPesan='',ringkasTeks='';
+  var sA=document.getElementById('qstepA');
+  var s1=document.getElementById('qstep1'),s2=document.getElementById('qstep2'),s3=document.getElementById('qstep3');
+  var p2=document.getElementById('qp2'),p3=document.getElementById('qp3');
+  function ke(a,b){a.classList.remove('active');b.classList.add('active');window.scrollTo({top:0,behavior:'smooth'});}
+  sA.querySelectorAll('.quiz-opt').forEach(function(b){b.addEventListener('click',function(){
+    status=b.dataset.status; p2.classList.add('done'); ke(sA,s1);
+  });});
+  s1.querySelectorAll('.quiz-opt').forEach(function(b){b.addEventListener('click',function(){
+    age=b.dataset.age; p3.classList.add('done'); ke(s1,s2);
+  });});
+  s2.querySelectorAll('.quiz-opt').forEach(function(b){b.addEventListener('click',function(){
+    need=b.dataset.need; ke(s2,s3);
+    document.getElementById('qResultProg').textContent='Program '+need;
+    document.getElementById('qResultText').textContent = need==='Full Day'
+      ? 'Untuk anak usia '+age+' yang dijemput sore, program Full Day paling pas. Si Kecil terdampingi penuh sampai jam 16.00, dibantu mandi, ganti baju, dan bersiap pulang.'
+      : 'Untuk anak usia '+age+' yang dijemput siang, program Reguler paling pas. Jam belajar inti dengan pendampingan penuh sampai jam 12.00.';
+    var lama = (status==='lama');
+    document.getElementById('bDaftar').style.display = lama ? 'none' : 'flex';
+    document.getElementById('bRinciIsi').innerHTML = lama
+      ? '<li>Pengembangan sekolah dan perawatan gedung</li>'
+        + '<li>Alat belajar dan bermain anak</li>'
+        + '<li>Kegiatan belajar, bermain, dan jalan-jalan singkat</li>'
+      : '<li>Pengembangan sekolah dan perawatan gedung</li>'
+        + '<li>Perlengkapan dan alat belajar anak</li>'
+        + '<li>Kegiatan belajar, bermain, dan jalan-jalan singkat</li>';
+    document.getElementById('bAwal').textContent = lama ? 'Rp 2.000.000' : 'Rp 4.000.000';
+    document.getElementById('bAwalKet').innerHTML = (lama ? 'Daftar ulang awal tahun pembelajaran' : 'Pembayaran awal tahun pembelajaran')
+      + '<small>Sudah dipotong subsidi BOP Rp 610.000</small>';
+    document.getElementById('qRingkas').innerHTML =
+      '<span><i class="fa-solid fa-user"></i> '+(lama?'Murid lama':'Murid baru')+'</span>'+
+      '<span><i class="fa-solid fa-child"></i> Usia '+age+'</span>'+
+      '<span><i class="fa-regular fa-clock"></i> '+(need==='Full Day'?'07.00 – 16.00 WIB':'07.00 – 12.00 WIB')+'</span>';
+    var mudaA = (age!=='4-6 tahun');
+    var bulanan = mudaA ? (need==='Full Day'?600000:300000) : (need==='Full Day'?380000:260000);
+    var rupiah = function(n){return 'Rp '+n.toLocaleString('id-ID');};
+    document.getElementById('bBulanan').textContent = rupiah(bulanan);
+    document.getElementById('bKet').textContent = 'Program '+need+', usia '+age;
+    document.getElementById('bNote').innerHTML =
+      'Pembayaran awal tahun boleh dibayar separuh dulu saat masuk, sisanya dicicil selama satu semester berjalan.'
+      + (mudaA ? ' Kelas Bahasa Inggris dan Komputer belum tersedia untuk usia ini.' : '')
+      + '<br>Angka di atas adalah perkiraan. Rincian pastinya dikonfirmasi admin saat pendaftaran.';
+    document.getElementById('bEkstra').classList.toggle('ada', !mudaA);
+    ringkasTeks='Status: '+(lama?'Murid lama':'Murid baru')+'  ·  Usia '+age+'  ·  Program '+need;
+    document.getElementById('gKelas').style.display = lama ? 'block' : 'none';
+    document.getElementById('gBukti').style.display = lama ? 'none' : 'grid';
+    document.getElementById('gBayar').style.display = lama ? 'none' : 'block';
+    document.getElementById('gKelas').querySelector('.f-isi').setAttribute('data-wajib', lama?'1':'0');
+    var t=encodeURIComponent("Assalamu'alaikum, saya ingin mendaftarkan anak saya di PAUD Terpadu Hebat.\nStatus: "+(lama?'Murid lama (daftar ulang)':'Murid baru')+"\nUsia anak: "+age+"\nProgram: "+need);
+    waPesan=t;
+  });});
+  document.getElementById('qBackA').addEventListener('click',function(){p2.classList.remove('done');ke(s1,sA);});
+  document.getElementById('qBack').addEventListener('click',function(){p3.classList.remove('done');ke(s2,s1);});
+  // ===== langkah 4: formulir pendaftaran =====
+  var s4=document.getElementById('qstep4'), s5=document.getElementById('qstep5');
+  var ALAMAT_KIRIM = 'https://script.google.com/macros/s/AKfycbymp7WSuJ1Jyh5FKDLn4yfYkJqH9Wd8T1QxF4S0b3QIXFv9X7uv60W-xx9NrKYRreUmAg/exec';
+  var pesan=document.getElementById('fPesan');
+  function kabar(teks,jenis){ pesan.className='f-pesan ada '+(jenis||'proses'); pesan.textContent=teks; }
+  function bersih(){ pesan.className='f-pesan'; }
+
+  document.getElementById('qKeForm').addEventListener('click',function(){
+    document.getElementById('fRingkas').textContent=ringkasTeks;
+    ke(s3,s4);
+  });
+  document.getElementById('qBackHasil').addEventListener('click',function(){ bersih(); ke(s4,s3); });
+
+  s4.querySelectorAll('input[type=file]').forEach(function(inp){
+    inp.addEventListener('change',function(){
+      var n=inp.parentElement.querySelector('.nama-file');
+      if(inp.files[0]){ n.textContent='\u2713 '+inp.files[0].name; n.classList.add('ada'); }
+      else { n.classList.remove('ada'); }
+    });
+  });
+
+  function nilai(n){ var e=document.getElementById('f_'+n); return e?e.value.trim():''; }
+  function cek(){
+    var kurang=null;
+    s4.querySelectorAll('.f-isi').forEach(function(w){
+      w.classList.remove('salah');
+      if(w.getAttribute('data-wajib')!=='1') return;
+      if(w.closest('#gKelas') && w.closest('#gKelas').style.display==='none') return;
+      if(w.closest('#gBukti') && w.closest('#gBukti').style.display==='none') return;
+      var e=w.querySelector('input,select,textarea');
+      var kosong = (e.type==='file') ? !e.files.length : !e.value.trim();
+      if(kosong){ w.classList.add('salah'); if(!kurang) kurang=w; }
+    });
+    return kurang;
+  }
+
+  // perkecil foto supaya PDF tidak berat
+  function kecilkan(file){
+    return new Promise(function(res,rej){
+      var fr=new FileReader();
+      fr.onload=function(){
+        var img=new Image();
+        img.onload=function(){
+          var m=1400, w=img.width, h=img.height;
+          if(w>m||h>m){ var r=Math.min(m/w,m/h); w=Math.round(w*r); h=Math.round(h*r); }
+          var c=document.createElement('canvas'); c.width=w; c.height=h;
+          c.getContext('2d').drawImage(img,0,0,w,h);
+          res({jpg:c.toDataURL('image/jpeg',0.75), w:w, h:h});
+        };
+        img.onerror=rej; img.src=fr.result;
+      };
+      fr.onerror=rej; fr.readAsDataURL(file);
+    });
+  }
+  function baca(file){
+    return new Promise(function(res,rej){
+      var fr=new FileReader();
+      fr.onload=function(){ res(new Uint8Array(fr.result)); };
+      fr.onerror=rej; fr.readAsArrayBuffer(file);
+    });
+  }
+
+  async function buatPdf(daftar){
+    var P=window.PDFLib; if(!P) throw new Error('pustaka PDF belum siap');
+    var pdf=await P.PDFDocument.create();
+    var font=await pdf.embedFont(P.StandardFonts.Helvetica);
+    for(var i=0;i<daftar.length;i++){
+      var d=daftar[i]; if(!d.file) continue;
+      if(d.file.type==='application/pdf'){
+        var lain=await P.PDFDocument.load(await baca(d.file),{ignoreEncryption:true});
+        var hal=await pdf.copyPages(lain, lain.getPageIndices());
+        hal.forEach(function(h){ pdf.addPage(h); });
+      } else {
+        var k=await kecilkan(d.file);
+        var gbr=await pdf.embedJpg(k.jpg);
+        var lebar=595, tinggi=842, pad=28, judul=26;
+        var muat=Math.min((lebar-pad*2)/k.w,(tinggi-pad*2-judul)/k.h);
+        var hl=pdf.addPage([lebar,tinggi]);
+        hl.drawText(d.label,{x:pad,y:tinggi-pad,size:11,font:font,color:P.rgb(0.05,0.29,0.25)});
+        hl.drawImage(gbr,{x:(lebar-k.w*muat)/2,y:(tinggi-judul-pad*2-k.h*muat)/2+pad,width:k.w*muat,height:k.h*muat});
+      }
+    }
+    var b=await pdf.saveAsBase64();
+    return b;
+  }
+
+  document.getElementById('fKirim').addEventListener('click', async function(){
+    var tombol=this;
+    var kurang=cek();
+    if(kurang){ kabar('Masih ada isian wajib yang kosong. Yang bertanda merah ya.','gagal'); kurang.scrollIntoView({block:'center',behavior:'smooth'}); return; }
+    tombol.disabled=true; kabar('Sedang menggabungkan dokumen jadi PDF, mohon tunggu sebentar...');
+    try{
+      var berkas=[
+        {label:'Akte Kelahiran', file:document.getElementById('f_akte').files[0]},
+        {label:'Kartu Keluarga', file:document.getElementById('f_kk').files[0]},
+        {label:'Kartu Identitas Anak', file:document.getElementById('f_kia').files[0]},
+        {label:'Pas Foto Anak', file:document.getElementById('f_pasfoto').files[0]},
+        {label:'Bukti Pembayaran Pendaftaran', file:document.getElementById('f_bukti').files[0]}
+      ];
+      var pdf64=await buatPdf(berkas);
+      var data={
+        status: (status==='lama'?'Murid Lama':'Murid Baru'),
+        usia: age, program: need,
+        kelas: nilai('kelas'),
+        nama_anak:nilai('nama_anak'), panggilan:nilai('panggilan'), jk:nilai('jk'),
+        tempat_lahir:nilai('tempat_lahir'), tgl_lahir:nilai('tgl_lahir'), agama:nilai('agama'),
+        warga:nilai('warga'), anak_ke:nilai('anak_ke'), saudara_kandung:nilai('saudara_kandung'),
+        saudara_tiri:nilai('saudara_tiri'), bahasa:nilai('bahasa'), berat_tinggi:nilai('berat_tinggi'),
+        goldar:nilai('goldar'), penyakit:nilai('penyakit'),
+        alamat:nilai('alamat'), rtrw:nilai('rtrw'), kelurahan:nilai('kelurahan'),
+        kecamatan:nilai('kecamatan'), kota:nilai('kota'), provinsi:nilai('provinsi'), kodepos:nilai('kodepos'),
+        nama_ayah:nilai('nama_ayah'), nama_ibu:nilai('nama_ibu'), kerja_ayah:nilai('kerja_ayah'),
+        kerja_ibu:nilai('kerja_ibu'), didik_ayah:nilai('didik_ayah'), didik_ibu:nilai('didik_ibu'),
+        nama_wali:nilai('nama_wali'), hub_wali:nilai('hub_wali'), kerja_wali:nilai('kerja_wali'),
+        didik_wali:nilai('didik_wali'), wa:nilai('wa'), alasan:nilai('alasan'),
+        pdf_base64: pdf64
+      };
+      if(!ALAMAT_KIRIM){ throw new Error('Pengiriman ke Google Drive belum dinyalakan. Hubungi admin.'); }
+      kabar('Mengirim data pendaftaran...');
+      var jawab=await fetch(ALAMAT_KIRIM,{method:'POST',body:JSON.stringify(data)});
+      var hasil=await jawab.json();
+      if(!hasil || !hasil.ok) throw new Error(hasil && hasil.pesan ? hasil.pesan : 'Pengiriman gagal');
+      document.getElementById('lDoc').href=hasil.docUrl;
+      document.getElementById('lPdf').href=hasil.pdfUrl;
+      var teks="Assalamu'alaikum, saya baru mengisi formulir pendaftaran PAUD Terpadu Hebat."
+        +"\nNama anak: "+data.nama_anak
+        +"\nStatus: "+data.status
+        +"\nUsia: "+data.usia
+        +"\nProgram: "+data.program
+        +"\nFormulir: "+hasil.docUrl
+        +"\nDokumen: "+hasil.pdfUrl;
+      document.getElementById('lWa').href='https://wa.me/6282325855007?text='+encodeURIComponent(teks);
+      bersih(); ke(s4,s5);
+    }catch(err){
+      kabar('Maaf, gagal mengirim. '+(err.message||'Coba lagi sebentar.'),'gagal');
+    }finally{ tombol.disabled=false; }
+  });
+
+  document.getElementById('qRestart').addEventListener('click',function(){
+    p2.classList.remove('done');p3.classList.remove('done');ke(s3,sA);
+  });
+})();
+</script>
+</body>
+</html>
